@@ -2,10 +2,24 @@
  "updatedAt": "2026-12-20",
  "owned": [
   {
-   "id": "istanbulkart",
+   "id": "vakifbank",
    "name": {
-    "tr": "İstanbulkart Plus",
-    "en": "İstanbulkart Plus"
+    "tr": "VakıfBank",
+    "en": "VakıfBank"
+   }
+  },
+  {
+   "id": "qnb",
+   "name": {
+    "tr": "QNB",
+    "en": "QNB"
+   }
+  },
+  {
+   "id": "enpara",
+   "name": {
+    "tr": "Enpara",
+    "en": "Enpara"
    }
   },
   {
@@ -18,22 +32,22 @@
   {
    "id": "hadi",
    "name": {
-    "tr": "Hadi Black",
-    "en": "Hadi Black"
+    "tr": "Hadi",
+    "en": "Hadi"
    }
   },
   {
-   "id": "papara",
+   "id": "cepteteb",
    "name": {
-    "tr": "Papara",
-    "en": "Papara"
+    "tr": "CEPTETEB",
+    "en": "CEPTETEB"
    }
   },
   {
-   "id": "enpara",
+   "id": "getirfinans",
    "name": {
-    "tr": "Enpara",
-    "en": "Enpara"
+    "tr": "GetirFinans",
+    "en": "GetirFinans"
    }
   },
   {
@@ -44,10 +58,45 @@
    }
   },
   {
+   "id": "istanbulkart",
+   "name": {
+    "tr": "İstanbulkart Plus",
+    "en": "İstanbulkart Plus"
+   }
+  },
+  {
+   "id": "papara",
+   "name": {
+    "tr": "Papara",
+    "en": "Papara"
+   }
+  },
+  {
    "id": "paycell",
    "name": {
     "tr": "Paycell",
     "en": "Paycell"
+   }
+  },
+  {
+   "id": "tami",
+   "name": {
+    "tr": "Tami",
+    "en": "Tami"
+   }
+  },
+  {
+   "id": "uption",
+   "name": {
+    "tr": "UPTION",
+    "en": "UPTION"
+   }
+  },
+  {
+   "id": "pep",
+   "name": {
+    "tr": "PeP",
+    "en": "PeP"
    }
   },
   {
@@ -60,44 +109,140 @@
  ],
  "cards": [
   {
-   "id": "istanbulkart",
-   "name": "İstanbulkart Plus",
+   "id": "vakifbank-f5acaa",
+   "owner": "vakifbank",
+   "name": "VakıfBank",
    "apps": [
     "Netflix",
-    "HBO Max",
+    "Spotify",
     "YouTube",
-    "Disney+",
+    "HBO Max",
     "Exxen",
-    "Spotify"
+    "GAİN",
+    "tabii",
+    "fizy",
+    "Amazon"
    ],
-   "percent": 50,
-   "cap": 250,
+   "percent": 25,
+   "cap": 200,
+   "total": 200,
+   "each": 50,
    "cash": false,
    "store": false,
-   "until": "2027-03-31",
-   "page": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2760",
+   "until": "2026-12-31",
+   "page": "https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292",
    "text": {
-    "tr": "Sanal kart da olur. İade 15 günde kart bakiyene gelir. Uygulamada kampanya iletisi izni açık olmalı.",
-    "en": "The virtual card works too. The refund reaches your card balance in 15 days. Campaign messages must be allowed in the app."
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. It may have other terms, check its page."
    }
   },
   {
-   "id": "on",
+   "id": "qnb-7e6e3b",
+   "owner": "qnb",
+   "name": "QNB",
+   "apps": [
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+   ],
+   "percent": 100,
+   "cap": 300,
+   "total": 300,
+   "each": 150,
+   "min": 750,
+   "cash": false,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.qnbcard.com.tr/kampanyalar/secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765",
+   "text": {
+    "tr": "Önce uygulamadan ya da SMS ile katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app or by SMS first. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "qnb-565b32",
+   "owner": "qnb",
+   "name": "QNB",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "Amazon"
+   ],
+   "percent": 20,
+   "cap": 200,
+   "total": 200,
+   "cash": false,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.qnbcard.com.tr/kampanyalar/qnb-kredi-kartinizla-dijital-platform-harcamalarina-20-indirim-firsati-43807",
+   "text": {
+    "tr": "Önce uygulamadan ya da SMS ile katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app or by SMS first. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "enpara-338167",
+   "owner": "enpara",
+   "name": "Enpara",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube"
+   ],
+   "percent": 50,
+   "cap": 150,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
+   "text": {
+    "tr": "O ay Ayın Enparalısı olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Needs the Ayın Enparalısı status that month. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "enpara-ca8ff4",
+   "owner": "enpara",
+   "name": "Enpara",
+   "apps": [
+    "ChatGPT",
+    "Gemini"
+   ],
+   "percent": 50,
+   "cap": 250,
+   "cash": true,
+   "store": true,
+   "until": "2026-12-31",
+   "page": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
+   "text": {
+    "tr": "O ay Ayın Enparalısı olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Needs the Ayın Enparalısı status that month. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "on-c492e7",
+   "owner": "on",
    "name": "ON",
    "apps": [
-    "Amazon",
     "Netflix",
-    "HBO Max",
-    "YouTube",
     "Spotify",
-    "Exxen",
-    "GAİN",
+    "YouTube",
     "Disney+",
-    "TV+",
-    "S Sport Plus",
-    "TOD",
+    "HBO Max",
+    "Exxen",
+    "MUBI",
+    "GAİN",
     "tabii",
-    "MUBI"
+    "TOD",
+    "TV+",
+    "Amazon",
+    "S Sport Plus"
    ],
    "percent": 50,
    "cap": 250,
@@ -107,11 +252,184 @@
    "until": "2026-12-31",
    "page": "https://on.com.tr/dijital-uyeliklerde-50-iade-onda",
    "text": {
-    "tr": "Banka ya da kredi kartı olur. Önce uygulamada Hemen Katıl demelisin.",
-    "en": "Debit or credit card. Join in the app first."
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. It may have other terms, check its page."
    }
   },
   {
+   "id": "cepteteb-cf53d2",
+   "owner": "cepteteb",
+   "name": "CEPTETEB",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "TV+",
+    "fizy",
+    "Amazon",
+    "S Sport Plus",
+    "Deezer",
+    "ChatGPT",
+    "LinkedIn",
+    "Apple Music"
+   ],
+   "percent": 50,
+   "cap": 300,
+   "cash": false,
+   "store": false,
+   "until": "2027-01-24",
+   "open": true,
+   "page": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
+   "text": {
+    "tr": "Son ekstren en az 25.000 TL olmalı. Başka şartı olabilir, sayfasına bak.",
+    "en": "Your last statement must be at least 25,000 TL. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "getirfinans-3ab98d",
+   "owner": "getirfinans",
+   "name": "GetirFinans",
+   "apps": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "percent": 20,
+   "cap": 250,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade/",
+   "text": {
+    "tr": "Başka şartı olabilir, sayfasına bak.",
+    "en": "It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "hayatfinans-0c5505",
+   "owner": "hayatfinans",
+   "name": "Hayat Finans",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "HBO Max",
+    "tabii",
+    "TOD",
+    "ChatGPT"
+   ],
+   "percent": 75,
+   "cap": 300,
+   "total": 300,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi",
+   "text": {
+    "tr": "Bir yakınına da Biz Kart tanımlamış olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "You must also have given a relative a Biz Kart. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "istanbulkart-92248b",
+   "owner": "istanbulkart",
+   "name": "İstanbulkart Plus",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen"
+   ],
+   "percent": 50,
+   "cap": 250,
+   "cash": false,
+   "store": false,
+   "until": "2027-03-31",
+   "page": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2760",
+   "text": {
+    "tr": "Uygulamada kampanya iletisi iznin açık olmalı. Başka şartı olabilir, sayfasına bak.",
+    "en": "Campaign messages must be allowed in the app. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "papara-f0e1a9",
+   "owner": "papara",
+   "name": "Papara",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "tabii",
+    "TOD",
+    "Amazon"
+   ],
+   "percent": 50,
+   "cap": 150,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.papara.com/cashback/platform-cashback",
+   "text": {
+    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "papara-0f23b9",
+   "owner": "papara",
+   "name": "Papara",
+   "apps": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "percent": 25,
+   "cap": 250,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.papara.com/cashback/yapay-zeka-cashback",
+   "text": {
+    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "paycell-9bec9e",
+   "owner": "paycell",
+   "name": "Paycell",
+   "apps": [
+    "HBO Max",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "TOD",
+    "TV+",
+    "fizy",
+    "S Sport Plus",
+    "Deezer",
+    "Storytel"
+   ],
+   "percent": 50,
+   "cap": 50,
+   "total": 50,
+   "cash": false,
+   "store": false,
+   "until": "2027-01-03",
+   "page": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-dijital-platformlarda-hediye",
+   "text": {
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. It may have other terms, check its page."
+   }
+  },
+  {
+   "owner": "hadi",
    "id": "hadi",
    "name": "Hadi Black",
    "apps": [
@@ -141,76 +459,27 @@
    }
   },
   {
-   "id": "papara",
-   "name": "Papara",
+   "id": "on-649142",
+   "owner": "on",
+   "name": "ON",
    "apps": [
-    "YouTube",
-    "Netflix",
-    "Spotify",
-    "Amazon",
-    "Disney+",
-    "HBO Max",
-    "tabii",
-    "TOD",
-    "Exxen"
+    "ChatGPT"
    ],
    "percent": 50,
-   "cap": 150,
+   "cap": 250,
+   "total": 250,
    "cash": true,
    "store": false,
    "until": "2026-12-31",
-   "page": "https://www.papara.com/cashback/platform-cashback",
+   "page": "https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
    "text": {
-    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın.",
-    "en": "You need 750 TL of spending in this and the last month."
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. It may have other terms, check its page."
    }
   },
   {
-   "id": "enpara",
-   "name": "Enpara",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube"
-   ],
-   "percent": 50,
-   "cap": 150,
-   "total": 1650,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
-   "text": {
-    "tr": "Kredi kartı gerekir ve o ay Ayın Enparalısı olmalısın.",
-    "en": "Needs the credit card and the Ayın Enparalısı status that month."
-   }
-  },
-  {
-   "id": "hayatfinans",
-   "name": "Hayat Finans",
-   "apps": [
-    "Spotify",
-    "Netflix",
-    "ChatGPT",
-    "HBO Max",
-    "YouTube",
-    "tabii",
-    "TOD"
-   ],
-   "percent": 75,
-   "cap": 300,
-   "total": 300,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi",
-   "text": {
-    "tr": "Bir yakınına da Biz Kart tanımlamış olmalısın.",
-    "en": "You must also have given a relative a Biz Kart."
-   }
-  },
-  {
-   "id": "paycell",
+   "id": "paycell-5366da",
+   "owner": "paycell",
    "name": "Paycell",
    "apps": [
     "Netflix"
@@ -223,8 +492,151 @@
    "until": "2026-12-31",
    "page": "https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden",
    "text": {
-    "tr": "Önce uygulamada Hemen Katıl demelisin.",
-    "en": "Join in the app first."
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "tami-cok",
+   "owner": "tami",
+   "name": "Tami",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "ChatGPT"
+   ],
+   "percent": 10,
+   "cap": 150,
+   "total": 150,
+   "per": {
+    "Netflix": {
+     "percent": 10,
+     "cap": 40
+    },
+    "Spotify": {
+     "percent": 10,
+     "cap": 30
+    },
+    "YouTube": {
+     "percent": 10,
+     "cap": 30
+    },
+    "ChatGPT": {
+     "percent": 10,
+     "cap": 50
+    }
+   },
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.tami.com.tr/kampanyalar/tami-kart",
+   "text": {
+    "tr": "Başka şartı olabilir, sayfasına bak.",
+    "en": "It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "uption-cok",
+   "owner": "uption",
+   "name": "UPTION",
+   "apps": [
+    "GAİN",
+    "ChatGPT",
+    "Disney+",
+    "HBO Max",
+    "Spotify",
+    "YouTube",
+    "Netflix"
+   ],
+   "percent": 100,
+   "cap": 330,
+   "per": {
+    "GAİN": {
+     "percent": 100,
+     "cap": 50
+    },
+    "ChatGPT": {
+     "percent": 100,
+     "cap": 70
+    },
+    "Disney+": {
+     "percent": 100,
+     "cap": 40
+    },
+    "HBO Max": {
+     "percent": 100,
+     "cap": 70
+    },
+    "Spotify": {
+     "percent": 100,
+     "cap": 30
+    },
+    "YouTube": {
+     "percent": 100,
+     "cap": 30
+    },
+    "Netflix": {
+     "percent": 100,
+     "cap": 40
+    }
+   },
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.uption.com.tr/kampanyalar",
+   "text": {
+    "tr": "Son 90 günde yurt dışı transferin ya da 30.000 TL havalen olmalı. Başka şartı olabilir, sayfasına bak.",
+    "en": "Needs a foreign transfer or 30,000 TL of transfers in the last 90 days. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "pep-cok",
+   "owner": "pep",
+   "name": "PeP",
+   "apps": [
+    "Exxen",
+    "Disney+",
+    "ChatGPT",
+    "Spotify",
+    "YouTube",
+    "Netflix"
+   ],
+   "percent": 50,
+   "cap": 480,
+   "per": {
+    "Exxen": {
+     "percent": 50,
+     "cap": 110
+    },
+    "Disney+": {
+     "percent": 50,
+     "cap": 85
+    },
+    "ChatGPT": {
+     "percent": 10,
+     "cap": 150
+    },
+    "Spotify": {
+     "percent": 50,
+     "cap": 30
+    },
+    "YouTube": {
+     "percent": 50,
+     "cap": 30
+    },
+    "Netflix": {
+     "percent": 50,
+     "cap": 75
+    }
+   },
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.peple.com.tr",
+   "text": {
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Katılım sayısı sınırlı. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. Places are limited. It may have other terms, check its page."
    }
   }
  ],
