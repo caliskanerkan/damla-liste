@@ -16,6 +16,20 @@
    }
   },
   {
+   "id": "teb",
+   "name": {
+    "tr": "TEB",
+    "en": "TEB"
+   }
+  },
+  {
+   "id": "fibabanka",
+   "name": {
+    "tr": "Fibabanka Hızlı Kart",
+    "en": "Fibabanka Hızlı Kart"
+   }
+  },
+  {
    "id": "enpara",
    "name": {
     "tr": "Enpara",
@@ -32,8 +46,8 @@
   {
    "id": "hadi",
    "name": {
-    "tr": "Hadi",
-    "en": "Hadi"
+    "tr": "Hadi Black",
+    "en": "Hadi Black"
    }
   },
   {
@@ -83,6 +97,13 @@
    "name": {
     "tr": "Tami",
     "en": "Tami"
+   }
+  },
+  {
+   "id": "tkpay",
+   "name": {
+    "tr": "TKPAY",
+    "en": "TKPAY"
    }
   },
   {
@@ -187,6 +208,51 @@
    }
   },
   {
+   "id": "teb-3ec052",
+   "owner": "teb",
+   "name": "TEB",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "Disney+",
+    "MUBI",
+    "Deezer",
+    "LinkedIn"
+   ],
+   "percent": 25,
+   "cap": 300,
+   "total": 300,
+   "max": 750,
+   "cash": false,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.teb.com.tr/sizin-icin/dijital-platform-300/",
+   "text": {
+    "tr": "Önce uygulamadan ya da SMS ile katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app or by SMS first. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "fibabanka-d07a37",
+   "owner": "fibabanka",
+   "name": "Fibabanka Hızlı Kart",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube"
+   ],
+   "percent": 25,
+   "cap": 150,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.fibabanka.com.tr/kartlar/banka-karti",
+   "text": {
+    "tr": "O ay bankanın uygulamasına en az bir kez girmelisin. Başka şartı olabilir, sayfasına bak.",
+    "en": "Open the bank's app at least once that month. It may have other terms, check its page."
+   }
+  },
+  {
    "id": "enpara-338167",
    "owner": "enpara",
    "name": "Enpara",
@@ -254,6 +320,36 @@
    "text": {
     "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
     "en": "Join in the app first. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "hadi-df3703",
+   "owner": "hadi",
+   "name": "Hadi Black",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "tabii",
+    "TOD",
+    "ChatGPT",
+    "Gemini"
+   ],
+   "percent": 50,
+   "cap": 500,
+   "each": 50,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
+   "text": {
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Son ekstren en az 10.000 TL olmalı. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. Your last statement must be at least 10,000 TL. It may have other terms, check its page."
    }
   },
   {
@@ -429,33 +525,26 @@
    }
   },
   {
-   "owner": "hadi",
-   "id": "hadi",
-   "name": "Hadi Black",
+   "id": "tkpay-d22bb5",
+   "owner": "tkpay",
+   "name": "TKPAY",
    "apps": [
     "Netflix",
-    "tabii",
-    "YouTube",
-    "GAİN",
     "Spotify",
-    "Disney+",
-    "Exxen",
-    "MUBI",
-    "HBO Max",
-    "TOD",
-    "ChatGPT",
-    "Gemini"
+    "YouTube",
+    "Amazon",
+    "Apple Music"
    ],
    "percent": 50,
-   "cap": 500,
-   "each": 50,
+   "cap": 200,
+   "total": 200,
    "cash": true,
    "store": false,
    "until": "2026-12-31",
-   "page": "https://www.hadikampanyalar.com.tr/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
+   "page": "https://tkpay.com/tr/campaign/dijital-platformlarda-nakit-iade",
    "text": {
-    "tr": "Önce uygulamada Katıl demelisin. Son ekstren en az 10.000 TL olmalı.",
-    "en": "Join in the app first. Your last statement must be at least 10,000 TL."
+    "tr": "Başka şartı olabilir, sayfasına bak.",
+    "en": "It may have other terms, check its page."
    }
   },
   {
