@@ -1,0 +1,935 @@
+{
+ "updatedAt": "2026-12-20",
+ "includes": [
+  {
+   "app": "YouTube",
+   "plans": [
+    "Bireysel",
+    "Aile"
+   ],
+   "covers": [
+    "YouTube Music",
+    "Spotify",
+    "Apple Music",
+    "Deezer",
+    "fizy"
+   ],
+   "text": {
+    "tr": "YouTube Premium'da YouTube Music de var. Müziği oradan dinleyebilirsin, listelerini taşıman gerekir.",
+    "en": "YouTube Premium includes YouTube Music. You can listen there, but you have to move your playlists."
+   }
+  }
+ ],
+ "steps": [
+  {
+   "app": "Netflix",
+   "plans": [
+    {
+     "name": "Özel",
+     "text": null
+    },
+    {
+     "name": "Standart",
+     "text": {
+      "tr": "4K gider, aynı anda 2 ekranda izlenir.",
+      "en": "No 4K, and two screens at a time."
+     }
+    },
+    {
+     "name": "Temel",
+     "text": {
+      "tr": "Aynı anda tek ekran, görüntü kalitesi daha düşük.",
+      "en": "One screen at a time, with lower picture quality."
+     }
+    }
+   ]
+  },
+  {
+   "app": "YouTube",
+   "plans": [
+    {
+     "name": "Bireysel",
+     "text": null
+    },
+    {
+     "name": "Lite",
+     "text": {
+      "tr": "YouTube Music olmaz. Müzik videolarında ve Shorts'ta reklam çıkar.",
+      "en": "No YouTube Music. Music videos and Shorts have ads."
+     }
+    }
+   ]
+  },
+  {
+   "app": "iCloud",
+   "plans": [
+    {
+     "name": "2 TB",
+     "text": null
+    },
+    {
+     "name": "200 GB",
+     "text": {
+      "tr": "200 GB'tan az kullanıyorsan yeter. Ayarlar'da iCloud bölümünden bakabilirsin.",
+      "en": "Enough if you use less than 200 GB. You can check in Settings, under iCloud."
+     }
+    },
+    {
+     "name": "50 GB",
+     "text": {
+      "tr": "50 GB'tan az kullanıyorsan yeter. Ayarlar'da iCloud bölümünden bakabilirsin.",
+      "en": "Enough if you use less than 50 GB. You can check in Settings, under iCloud."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Google One",
+   "plans": [
+    {
+     "name": "200 GB",
+     "text": null
+    },
+    {
+     "name": "100 GB",
+     "text": {
+      "tr": "100 GB'tan az kullanıyorsan yeter.",
+      "en": "Enough if you use less than 100 GB."
+     }
+    }
+   ]
+  },
+  {
+   "app": "ChatGPT",
+   "plans": [
+    {
+     "name": "Pro",
+     "text": null
+    },
+    {
+     "name": "Plus",
+     "text": {
+      "tr": "Kullanım sınırın düşer.",
+      "en": "Your usage limit gets lower."
+     }
+    },
+    {
+     "name": "Go",
+     "text": {
+      "tr": "Kullanım sınırın düşer, gelişmiş özelliklerin bir kısmı gider.",
+      "en": "Lower usage limits and fewer advanced features."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Claude",
+   "plans": [
+    {
+     "name": "Max",
+     "text": null
+    },
+    {
+     "name": "Pro",
+     "text": {
+      "tr": "Kullanım sınırın düşer.",
+      "en": "Your usage limit gets lower."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Gemini",
+   "plans": [
+    {
+     "name": "Ultra",
+     "text": null
+    },
+    {
+     "name": "Pro",
+     "text": {
+      "tr": "Kullanım sınırın düşer.",
+      "en": "Your usage limit gets lower."
+     }
+    },
+    {
+     "name": "Plus",
+     "text": {
+      "tr": "Kullanım sınırın düşer.",
+      "en": "Your usage limit gets lower."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Grok",
+   "plans": [
+    {
+     "name": "Heavy",
+     "text": null
+    },
+    {
+     "name": "SuperGrok",
+     "text": {
+      "tr": "Kullanım sınırın düşer.",
+      "en": "Your usage limit gets lower."
+     }
+    },
+    {
+     "name": "Lite",
+     "text": {
+      "tr": "Kullanım sınırın düşer.",
+      "en": "Your usage limit gets lower."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Perplexity",
+   "plans": [
+    {
+     "name": "Max",
+     "text": null
+    },
+    {
+     "name": "Pro",
+     "text": {
+      "tr": "Kullanım sınırın düşer.",
+      "en": "Your usage limit gets lower."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Copilot",
+   "plans": [
+    {
+     "name": "Max",
+     "text": null
+    },
+    {
+     "name": "Pro+",
+     "text": {
+      "tr": "Aylık kredin azalır.",
+      "en": "Fewer credits a month."
+     }
+    },
+    {
+     "name": "Pro",
+     "text": {
+      "tr": "Aylık kredin azalır, bazı modeller gider.",
+      "en": "Fewer credits a month and fewer models."
+     }
+    }
+   ]
+  },
+  {
+   "app": "HBO Max",
+   "plans": [
+    {
+     "name": "Premium",
+     "text": null
+    },
+    {
+     "name": "Standart",
+     "text": {
+      "tr": "Görüntü kalitesi ve aynı anda izleyen cihaz sayısı düşer.",
+      "en": "Lower picture quality and fewer devices at a time."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Exxen",
+   "plans": [
+    {
+     "name": "Reklamsız",
+     "text": null
+    },
+    {
+     "name": "Reklamlı",
+     "text": {
+      "tr": "Araya reklam girer.",
+      "en": "There are ads."
+     }
+    }
+   ]
+  },
+  {
+   "app": "PS Plus",
+   "plans": [
+    {
+     "name": "Deluxe",
+     "text": null
+    },
+    {
+     "name": "Extra",
+     "text": {
+      "tr": "Klasik oyunlar ve oyun denemeleri gider.",
+      "en": "No classic games or game trials."
+     }
+    },
+    {
+     "name": "Essential",
+     "text": {
+      "tr": "Oyun kataloğu gider, aylık oyunlar ve çevrim içi oynama kalır.",
+      "en": "No game catalogue. Monthly games and online play stay."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Game Pass",
+   "plans": [
+    {
+     "name": "Ultimate",
+     "text": null
+    },
+    {
+     "name": "Premium",
+     "text": {
+      "tr": "Yeni oyunların bir kısmı çıktığı gün gelmez.",
+      "en": "Some new games do not arrive on release day."
+     }
+    },
+    {
+     "name": "Essential",
+     "text": {
+      "tr": "Oyun kataloğu küçülür.",
+      "en": "A smaller game catalogue."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Microsoft",
+   "plans": [
+    {
+     "name": "Premium",
+     "text": null
+    },
+    {
+     "name": "Bireysel",
+     "text": {
+      "tr": "Yapay zekâ kullanım sınırın düşer.",
+      "en": "Lower AI usage limits."
+     }
+    },
+    {
+     "name": "Basic",
+     "text": {
+      "tr": "Masaüstü Word ve Excel gider, web ve telefon sürümleri kalır.",
+      "en": "No desktop Word and Excel. Web and phone versions stay."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Canva",
+   "plans": [
+    {
+     "name": "Business",
+     "text": null
+    },
+    {
+     "name": "Pro",
+     "text": {
+      "tr": "Ekip özellikleri azalır.",
+      "en": "Fewer team features."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Notion",
+   "plans": [
+    {
+     "name": "Business",
+     "text": null
+    },
+    {
+     "name": "Plus",
+     "text": {
+      "tr": "Ekip özellikleri azalır.",
+      "en": "Fewer team features."
+     }
+    }
+   ]
+  },
+  {
+   "app": "CapCut",
+   "plans": [
+    {
+     "name": "Pro",
+     "text": null
+    },
+    {
+     "name": "Standart",
+     "text": {
+      "tr": "Gelişmiş düzenleme araçlarının bir kısmı gider.",
+      "en": "Fewer advanced editing tools."
+     }
+    }
+   ]
+  },
+  {
+   "app": "Crunchyroll",
+   "plans": [
+    {
+     "name": "Mega Fan",
+     "text": null
+    },
+    {
+     "name": "Fan",
+     "text": {
+      "tr": "İndirip izleme gider, aynı anda tek cihaz.",
+      "en": "No downloads, one device at a time."
+     }
+    }
+   ]
+  }
+ ],
+ "cheaper": [
+  {
+   "apps": [
+    "Spotify",
+    "YouTube Music"
+   ],
+   "app": "Apple Music",
+   "plans": [
+    {
+     "from": "Bireysel",
+     "to": "Bireysel"
+    },
+    {
+     "from": "Aile",
+     "to": "Aile"
+    }
+   ],
+   "text": {
+    "tr": "Müzik arşivi benzer. Çalma listelerini taşıman gerekir.",
+    "en": "A similar catalogue. You have to move your playlists."
+   }
+  },
+  {
+   "apps": [
+    "Spotify",
+    "YouTube Music",
+    "Apple Music"
+   ],
+   "app": "Deezer",
+   "plans": [
+    {
+     "from": "Bireysel",
+     "to": "Premium"
+    },
+    {
+     "from": "Aile",
+     "to": "Aile"
+    }
+   ],
+   "text": {
+    "tr": "Müzik arşivi benzer. Çalma listelerini taşıman gerekir.",
+    "en": "A similar catalogue. You have to move your playlists."
+   }
+  }
+ ],
+ "shared": [
+  {
+   "app": "Spotify",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Duo",
+     "people": 2
+    },
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 6
+    }
+   ]
+  },
+  {
+   "app": "Apple Music",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 6
+    }
+   ]
+  },
+  {
+   "app": "YouTube",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 6
+    }
+   ]
+  },
+  {
+   "app": "YouTube Music",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 6
+    }
+   ]
+  },
+  {
+   "app": "Storytel",
+   "plans": [
+    {
+     "single": "Sınırsız",
+     "group": "Aile",
+     "people": 2
+    }
+   ]
+  }
+ ],
+ "free": [
+  {
+   "app": "ChatGPT",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "Claude",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "Gemini",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "Grok",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "Perplexity",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "Copilot",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "DeepL",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "Grammarly",
+   "text": {
+    "tr": "Ücretsiz sürümü var, kullanım sınırı daha düşük.",
+    "en": "It has a free version with lower limits."
+   }
+  },
+  {
+   "app": "Spotify",
+   "text": {
+    "tr": "Ücretsiz sürümü var, araya reklam girer.",
+    "en": "It has a free version with ads."
+   }
+  },
+  {
+   "app": "YouTube",
+   "text": {
+    "tr": "Ücretsiz sürümü var, araya reklam girer.",
+    "en": "It has a free version with ads."
+   }
+  },
+  {
+   "app": "YouTube Music",
+   "text": {
+    "tr": "Ücretsiz sürümü var, araya reklam girer.",
+    "en": "It has a free version with ads."
+   }
+  },
+  {
+   "app": "Deezer",
+   "text": {
+    "tr": "Ücretsiz sürümü var, araya reklam girer.",
+    "en": "It has a free version with ads."
+   }
+  },
+  {
+   "app": "Duolingo",
+   "text": {
+    "tr": "Ücretsiz sürümü var, araya reklam girer.",
+    "en": "It has a free version with ads."
+   }
+  },
+  {
+   "app": "Canva",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "Notion",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "Strava",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "X",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "Telegram",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "Discord",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "LinkedIn",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "Snapchat",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "Todoist",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "TickTick",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "CapCut",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "Figma",
+   "text": {
+    "tr": "Ücretsiz sürümü temel işlere yetiyor.",
+    "en": "The free version covers the basics."
+   }
+  },
+  {
+   "app": "tabii",
+   "text": {
+    "tr": "Ücretsiz üyeliği var. Premium spor yayınları ve bazı içerikler kapanır.",
+    "en": "It has a free membership, without premium sports and some shows."
+   }
+  }
+ ],
+ "instead": [
+  {
+   "apps": [
+    "1Password"
+   ],
+   "name": {
+    "tr": "Bitwarden",
+    "en": "Bitwarden"
+   },
+   "store": 1137397744,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/17/d7/d217d7b3-67ba-c28b-8a2d-ab8eddab66de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+   "background": "#175DDD",
+   "text": {
+    "tr": "Sınırsız şifre ve cihaz ücretsiz.",
+    "en": "Unlimited passwords and devices for free."
+   }
+  },
+  {
+   "apps": [
+    "Headspace",
+    "Calm",
+    "Meditopia"
+   ],
+   "name": {
+    "tr": "Insight Timer",
+    "en": "Insight Timer"
+   },
+   "store": 337472899,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/ce/e4/3ecee496-9887-282e-b43d-8c664588edd2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+   "background": "#FFFFFF",
+   "text": {
+    "tr": "Binlerce meditasyon ücretsiz. Çoğu İngilizce.",
+    "en": "Thousands of free meditations."
+   }
+  },
+  {
+   "apps": [
+    "Chess.com"
+   ],
+   "name": {
+    "tr": "Lichess",
+    "en": "Lichess"
+   },
+   "store": 1662361230,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/ce/01/8fce01c5-332f-450b-0f0b-a8c065245da8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+   "background": "#121416",
+   "text": {
+    "tr": "Tamamen ücretsiz ve reklamsız satranç.",
+    "en": "Chess, fully free and without ads."
+   }
+  },
+  {
+   "apps": [
+    "Evernote",
+    "Goodnotes",
+    "Notability",
+    "CamScanner"
+   ],
+   "name": {
+    "tr": "Notlar",
+    "en": "Notes"
+   },
+   "store": 1110145109,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/53/65/e853659a-0888-7264-743e-0e3875d1505f/notesCalistoga-0-0-1x_U007epad-0-1-85-220.png/",
+   "background": "#F1F1F1",
+   "text": {
+    "tr": "iPhone'unda hazır. Not alır, elle yazar, belge tarar.",
+    "en": "Already on your iPhone. Takes notes, handwriting and scans."
+   }
+  },
+  {
+   "apps": [
+    "Todoist",
+    "TickTick"
+   ],
+   "name": {
+    "tr": "Anımsatıcılar",
+    "en": "Reminders"
+   },
+   "store": 1108187841,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/b4/39/4bb43986-4714-adc7-459a-1b7c7aafff1d/remindersCalistoga-0-0-1x_U007epad-0-1-0-0-85-220.png/",
+   "background": "#F5F5F6",
+   "text": {
+    "tr": "iPhone'unda hazır. Listeler, tarihler ve ortak liste var.",
+    "en": "Already on your iPhone. Lists, dates and shared lists."
+   }
+  },
+  {
+   "apps": [
+    "Picsart",
+    "VSCO",
+    "Facetune"
+   ],
+   "name": {
+    "tr": "Snapseed",
+    "en": "Snapseed"
+   },
+   "store": 439438619,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a5/47/9da54743-899e-3228-1ff0-81b2551e6d29/ProdAppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/",
+   "background": "#F5F5F5",
+   "text": {
+    "tr": "Fotoğraf düzenleme araçlarının hepsi ücretsiz.",
+    "en": "All of its photo tools are free."
+   }
+  },
+  {
+   "apps": [
+    "CapCut",
+    "InShot"
+   ],
+   "name": {
+    "tr": "iMovie",
+    "en": "iMovie"
+   },
+   "store": 377298193,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/a7/63/55a76363-cdbd-af06-4165-5bb3773e12c2/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/",
+   "background": "#4524B7",
+   "text": {
+    "tr": "Apple’ın ücretsiz video uygulaması, filigran koymaz. Hazır şablonu daha az.",
+    "en": "Apple’s free video app, no watermark. Fewer templates."
+   }
+  },
+  {
+   "apps": [
+    "Babbel",
+    "Busuu",
+    "Memrise"
+   ],
+   "name": {
+    "tr": "Duolingo",
+    "en": "Duolingo"
+   },
+   "store": 570060128,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/75/94/127594ad-5261-7242-aa9f-1b8bddcec173/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+   "background": "#58CC02",
+   "text": {
+    "tr": "Dersleri ücretsiz, araya reklam girer.",
+    "en": "Free lessons, with ads."
+   }
+  },
+  {
+   "apps": [
+    "Strava"
+   ],
+   "name": {
+    "tr": "Nike Run Club",
+    "en": "Nike Run Club"
+   },
+   "store": 387771637,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/69/99/a8699996-b454-c72e-9736-496143873495/AppIconProd-0-0-1x_U007ephone-0-1-0-85-220.png/",
+   "background": "#000000",
+   "text": {
+    "tr": "Koşu kaydı ve rehberli koşular ücretsiz. Bisiklet yok.",
+    "en": "Free run tracking and guided runs. No cycling."
+   }
+  },
+  {
+   "apps": [
+    "Microsoft"
+   ],
+   "name": {
+    "tr": "Google Dokümanlar",
+    "en": "Google Docs"
+   },
+   "store": 842842640,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/55/87/87558771-2947-362c-b5c8-d6724c2f4b42/docs_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/",
+   "background": "#FEFFFF",
+   "text": {
+    "tr": "Belge yazmak ücretsiz, Word dosyalarını da açar.",
+    "en": "Free for writing, and it opens Word files."
+   }
+  },
+  {
+   "apps": [
+    "Dropbox"
+   ],
+   "name": {
+    "tr": "Google Drive",
+    "en": "Google Drive"
+   },
+   "store": 507874739,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/a8/1a/97a81a80-725d-978f-0291-99ec770c9f05/drive_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/",
+   "background": "#FFFFFF",
+   "text": {
+    "tr": "Google hesabında 15 GB'a kadar yer ücretsiz.",
+    "en": "A Google account has up to 15 GB for free."
+   }
+  },
+  {
+   "apps": [
+    "iCloud"
+   ],
+   "name": {
+    "tr": "Google Fotoğraflar",
+    "en": "Google Photos"
+   },
+   "store": 962194608,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fa/53/d4fa533a-82cd-f6c2-4479-d6ee13ab333b/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/",
+   "background": "#FFFFFF",
+   "text": {
+    "tr": "Fotoğrafların için 15 GB'a kadar yer ücretsiz. Telefon yedeğin için iCloud'un ücretsiz 5 GB'ı kalır.",
+    "en": "Up to 15 GB for photos for free. Your phone backup has the free 5 GB of iCloud."
+   }
+  },
+  {
+   "apps": [
+    "DeepL"
+   ],
+   "name": {
+    "tr": "Google Çeviri",
+    "en": "Google Translate"
+   },
+   "store": 414706506,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/d5/55/9bd555c9-3e09-b69f-64d5-41265f3c8a62/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/",
+   "background": "#FEFEFE",
+   "text": {
+    "tr": "Çevirisi ücretsiz.",
+    "en": "Translation is free."
+   }
+  },
+  {
+   "apps": [
+    "Zoom"
+   ],
+   "name": {
+    "tr": "Google Meet",
+    "en": "Google Meet"
+   },
+   "store": 1096918571,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/28/21/7e28215c-e20b-2932-3713-f37b64998171/meet_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/",
+   "background": "#FFFFFF",
+   "text": {
+    "tr": "Üç ve daha fazla kişide 60 dakikaya kadar ücretsiz.",
+    "en": "Free for up to 60 minutes with three or more people."
+   }
+  },
+  {
+   "apps": [
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "GAİN",
+    "MUBI"
+   ],
+   "name": {
+    "tr": "tabii",
+    "en": "tabii"
+   },
+   "store": 1668441657,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/f3/4e/48f34e2d-b759-f839-8275-8657f377cc0a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/",
+   "background": "#000000",
+   "text": {
+    "tr": "Yerini tutmaz, ama ücretsiz dizi ve filmleri var.",
+    "en": "Not the same, but it has free series and films."
+   }
+  }
+ ]
+}
