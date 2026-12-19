@@ -633,7 +633,7 @@
    "cash": true,
    "store": false,
    "until": "2026-12-31",
-   "page": "https://www.peple.com.tr",
+   "page": "https://www.peple.com.tr/",
    "text": {
     "tr": "Önce uygulamada kampanyaya katılmalısın. Katılım sayısı sınırlı. Başka şartı olabilir, sayfasına bak.",
     "en": "Join in the app first. Places are limited. It may have other terms, check its page."
