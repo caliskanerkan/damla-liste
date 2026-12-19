@@ -162,7 +162,8 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 10000
         },
         {
           "name": "Pro",
@@ -240,7 +241,8 @@
           "detail": "App Store",
           "price": 450,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4499
         }
       ]
     },
@@ -259,14 +261,16 @@
           "detail": "App Store",
           "price": 260,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2600
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 350,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3550
         }
       ]
     },
@@ -318,7 +322,8 @@
           "detail": "App Store",
           "price": 85,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 840
         },
         {
           "name": "200 GB",
@@ -344,7 +349,8 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         },
         {
           "name": "Pro",
@@ -476,7 +482,8 @@
           "detail": "App Store",
           "price": 190,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1360
         }
       ]
     },
@@ -495,14 +502,16 @@
           "detail": "App Store",
           "price": 240,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1920
         },
         {
           "name": "Business",
           "detail": "App Store",
           "price": 340,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3400
         }
       ]
     },
@@ -528,7 +537,8 @@
           "detail": "App Store",
           "price": 330,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3300
         },
         {
           "name": "Aile",
@@ -542,7 +552,8 @@
           "detail": "App Store",
           "price": 720,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 7200
         }
       ]
     },
@@ -561,7 +572,8 @@
           "detail": "App Store",
           "price": 170,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1210
         }
       ]
     },
@@ -664,7 +676,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1200
         },
         {
           "name": "Pro",
@@ -754,14 +767,16 @@
           "detail": "App Store",
           "price": 110,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 660
         },
         {
           "name": "Business",
           "detail": "App Store",
           "price": 220,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1800
         }
       ]
     },
@@ -780,7 +795,8 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 10000
         },
         {
           "name": "Max",
@@ -813,7 +829,8 @@
           "detail": "App Store",
           "price": 1300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 13000
         },
         {
           "name": "Heavy",
@@ -839,7 +856,8 @@
           "detail": "App Store",
           "price": 130,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         }
       ]
     },
@@ -858,7 +876,8 @@
           "detail": "App Store",
           "price": 229,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1980
         }
       ]
     },
@@ -876,21 +895,24 @@
           "detail": "App Store",
           "price": 98,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 950
         },
         {
           "name": "Acrobat",
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1200
         },
         {
           "name": "Photoshop",
           "detail": "Mobil ve web",
           "price": 350,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         }
       ]
     },
@@ -909,14 +931,16 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         },
         {
           "name": "Business",
           "detail": "App Store",
           "price": 1300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 13000
         }
       ]
     },
@@ -984,7 +1008,8 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         },
         {
           "name": "Aile",
@@ -1069,7 +1094,8 @@
           "detail": "App Store",
           "price": 90,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 749
         }
       ]
     },
@@ -1196,7 +1222,8 @@
           "detail": "App Store",
           "price": 60,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 549
         },
         {
           "name": "Professional",
@@ -1234,7 +1261,8 @@
           "detail": "App Store",
           "price": 779,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 7800
         }
       ]
     },
@@ -1339,7 +1367,8 @@
           "detail": "App Store",
           "price": 359,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1600
         }
       ]
     },
@@ -1383,7 +1412,8 @@
           "detail": "App Store",
           "price": 380,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3199
         },
         {
           "name": "Unlimited",
@@ -1410,7 +1440,8 @@
           "detail": "App Store",
           "price": 120,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         },
         {
           "name": "Pro",
@@ -1549,7 +1580,8 @@
           "detail": "App Store",
           "price": 67,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 300
         }
       ]
     },
@@ -1569,14 +1601,16 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         },
         {
           "name": "Premier",
           "detail": "App Store",
           "price": 1500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 15000
         }
       ]
     },
@@ -1596,7 +1630,8 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         }
       ]
     },
@@ -1616,14 +1651,16 @@
           "detail": "App Store",
           "price": 88,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         }
       ]
     },
@@ -1643,7 +1680,8 @@
           "detail": "App Store",
           "price": 73,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 440
         }
       ]
     },
@@ -1690,21 +1728,24 @@
           "detail": "App Store",
           "price": 110,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 950
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 285,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2350
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 449,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3799
         }
       ]
     },
@@ -1744,21 +1785,24 @@
           "detail": "App Store",
           "price": 119,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 549
         },
         {
           "name": "Platinum",
           "detail": "App Store",
           "price": 179,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 849
         },
         {
           "name": "Diamond",
           "detail": "App Store",
           "price": 279,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1199
         }
       ]
     },
@@ -1778,14 +1822,16 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 590
         },
         {
           "name": "Gold",
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1480
         }
       ]
     },
@@ -1876,7 +1922,8 @@
           "detail": "App Store",
           "price": 1110,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 11000
         },
         {
           "name": "Plus",
@@ -1890,7 +1937,8 @@
           "detail": "App Store",
           "price": 4450,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 44000
         }
       ]
     },
@@ -1942,7 +1990,8 @@
           "detail": "App Store",
           "price": 499,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2499
         }
       ]
     },
@@ -1962,14 +2011,16 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 850
         },
         {
           "name": "Platinum",
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 750
         }
       ]
     },
@@ -2061,7 +2112,8 @@
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4000
         }
       ]
     },
@@ -2081,7 +2133,8 @@
           "detail": "App Store",
           "price": 135,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 829
         }
       ]
     },
@@ -2101,7 +2154,8 @@
           "detail": "App Store",
           "price": 360,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3500
         }
       ]
     },
@@ -2121,7 +2175,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1999
         }
       ]
     },
@@ -2141,7 +2196,8 @@
           "detail": "App Store",
           "price": 130,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1200
         }
       ]
     },
@@ -2185,7 +2241,8 @@
           "detail": "App Store",
           "price": 349,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1470
         }
       ]
     },
@@ -2257,7 +2314,8 @@
           "detail": "App Store",
           "price": 440,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1870
         }
       ]
     },
@@ -2289,7 +2347,8 @@
           "detail": "App Store",
           "price": 1200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 10000
         }
       ]
     },
@@ -2309,21 +2368,24 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2500
         },
         {
           "name": "Standart",
           "detail": "App Store",
           "price": 800,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 8000
         },
         {
           "name": "Plus",
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 10000
         }
       ]
     },
@@ -2343,7 +2405,8 @@
           "detail": "App Store",
           "price": 350,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3500
         }
       ]
     },
@@ -2363,7 +2426,8 @@
           "detail": "App Store",
           "price": 310,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         }
       ]
     },
@@ -2383,7 +2447,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         }
       ]
     },
@@ -2427,21 +2492,24 @@
           "detail": "App Store",
           "price": 230,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2000
         },
         {
           "name": "Aile",
           "detail": "App Store",
           "price": 350,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         },
         {
           "name": "Teams",
           "detail": "App Store",
           "price": 1300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 15000
         }
       ]
     },
@@ -2535,14 +2603,16 @@
           "detail": "App Store",
           "price": 245,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2450
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 1560,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 14499
         }
       ]
     },
@@ -2562,14 +2632,16 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2500
         },
         {
           "name": "Friend",
           "detail": "App Store",
           "price": 800,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 8000
         }
       ]
     },
@@ -2589,7 +2661,8 @@
           "detail": "App Store",
           "price": 49,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 440
         }
       ]
     },
@@ -2616,21 +2689,24 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         },
         {
           "name": "Pro II",
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 10000
         },
         {
           "name": "Pro III",
           "detail": "App Store",
           "price": 1500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 15000
         }
       ]
     },
@@ -2674,14 +2750,16 @@
           "detail": "App Store",
           "price": 179,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1950
         },
         {
           "name": "Aile",
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2950
         }
       ]
     },
@@ -2701,7 +2779,8 @@
           "detail": "App Store",
           "price": 30,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 160
         }
       ]
     },
@@ -2802,14 +2881,16 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         },
         {
           "name": "Remote Watch",
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         }
       ]
     },
@@ -2841,7 +2922,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2000
         }
       ]
     },
@@ -2861,7 +2943,8 @@
           "detail": "App Store",
           "price": 230,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         }
       ]
     },
@@ -2901,7 +2984,8 @@
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 900
         }
       ]
     },
@@ -2953,7 +3037,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         }
       ]
     },
@@ -2973,7 +3058,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2500
         }
       ]
     },
@@ -3061,14 +3147,16 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2000
         },
         {
           "name": "Premium Plus",
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4000
         },
         {
           "name": "Ultra",
@@ -3166,21 +3254,24 @@
           "detail": "App Store",
           "price": 85,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 849
         },
         {
           "name": "Standard",
           "detail": "App Store",
           "price": 1199,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 11999
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 1799,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 17999
         }
       ]
     },
@@ -3200,7 +3291,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2300
         }
       ]
     },
@@ -3220,14 +3312,16 @@
           "detail": "App Store",
           "price": 450,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4000
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 900,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 9000
         }
       ]
     },
@@ -3259,7 +3353,8 @@
           "detail": "App Store",
           "price": 180,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1300
         }
       ]
     },
@@ -3306,7 +3401,8 @@
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         }
       ]
     },
@@ -3413,7 +3509,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         },
         {
           "name": "card EU 7",
@@ -3427,7 +3524,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         }
       ]
     },
@@ -3467,7 +3565,8 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 600
         }
       ]
     },
@@ -3487,7 +3586,8 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 600
         }
       ]
     },
@@ -3507,7 +3607,8 @@
           "detail": "App Store",
           "price": 55,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 330
         }
       ]
     },
@@ -3547,7 +3648,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2500
         }
       ]
     },
@@ -3567,7 +3669,8 @@
           "detail": "App Store",
           "price": 27,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 275
         }
       ]
     },
@@ -3587,7 +3690,8 @@
           "detail": "App Store",
           "price": 129,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         }
       ]
     },
@@ -3647,7 +3751,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         }
       ]
     },
@@ -3701,7 +3806,8 @@
           "detail": "App Store",
           "price": 16,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 110
         }
       ]
     },
@@ -3721,7 +3827,8 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 400
         }
       ]
     },
@@ -3741,7 +3848,8 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 600
         }
       ]
     },
@@ -3761,7 +3869,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         }
       ]
     },
@@ -3841,14 +3950,16 @@
           "detail": "App Store",
           "price": 20,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 150
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 20,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 150
         }
       ]
     },
@@ -3868,7 +3979,8 @@
           "detail": "App Store",
           "price": 350,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3500
         }
       ]
     },
@@ -3888,7 +4000,8 @@
           "detail": "App Store",
           "price": 120,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 719
         }
       ]
     },
@@ -3908,14 +4021,16 @@
           "detail": "App Store",
           "price": 8,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 80
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         }
       ]
     },
@@ -4015,21 +4130,24 @@
           "detail": "App Store",
           "price": 40,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 280
         },
         {
           "name": "Play",
           "detail": "App Store",
           "price": 56,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 400
         },
         {
           "name": "Learn",
           "detail": "App Store",
           "price": 179,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1499
         }
       ]
     },
@@ -4049,7 +4167,8 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         }
       ]
     },
@@ -4069,7 +4188,8 @@
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         }
       ]
     },
@@ -4109,7 +4229,8 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         }
       ]
     },
@@ -4129,7 +4250,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1500
         }
       ]
     },
@@ -4209,7 +4331,8 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         }
       ]
     },
@@ -4263,7 +4386,8 @@
           "detail": "App Store",
           "price": 230,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2300
         }
       ]
     },
@@ -4290,7 +4414,8 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         }
       ]
     },
@@ -4310,7 +4435,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1000
         }
       ]
     },
@@ -4364,14 +4490,16 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4000
         },
         {
           "name": "Ultimate",
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         }
       ]
     },
@@ -4391,7 +4519,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1200
         }
       ]
     },
@@ -4411,28 +4540,32 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         },
         {
           "name": "Yeşil",
           "detail": "App Store",
           "price": 750,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 7500
         },
         {
           "name": "Kırmızı",
           "detail": "App Store",
           "price": 1200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 12000
         },
         {
           "name": "Özel",
           "detail": "App Store",
           "price": 3000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 30000
         }
       ]
     },
@@ -4472,7 +4605,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1700
         }
       ]
     },
@@ -4519,7 +4653,8 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         },
         {
           "name": "Pro",
@@ -4546,7 +4681,8 @@
           "detail": "App Store",
           "price": 410,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4100
         }
       ]
     },
@@ -4586,7 +4722,8 @@
           "detail": "App Store",
           "price": 40,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 300
         }
       ]
     },
@@ -4606,7 +4743,8 @@
           "detail": "App Store",
           "price": 90,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 700
         }
       ]
     },
@@ -4673,7 +4811,8 @@
           "detail": "App Store",
           "price": 50,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 200
         }
       ]
     },
@@ -4713,7 +4852,8 @@
           "detail": "App Store",
           "price": 50,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 250
         }
       ]
     },
@@ -4773,7 +4913,8 @@
           "detail": "App Store",
           "price": 50,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 500
         }
       ]
     },
@@ -4793,14 +4934,16 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1600
         }
       ]
     },
@@ -4827,7 +4970,8 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         }
       ]
     },
@@ -4867,7 +5011,8 @@
           "detail": "App Store",
           "price": 380,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1920
         }
       ]
     },
@@ -4887,7 +5032,8 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         }
       ]
     },
@@ -4948,7 +5094,8 @@
           "detail": "App Store",
           "price": 99,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 990
         }
       ]
     },
@@ -4968,7 +5115,8 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 580
         }
       ]
     },
@@ -4988,7 +5136,8 @@
           "detail": "App Store",
           "price": 73,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 400
         }
       ]
     },
@@ -5028,7 +5177,8 @@
           "detail": "App Store",
           "price": 1750,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 17500
         }
       ]
     },
@@ -5048,7 +5198,8 @@
           "detail": "App Store",
           "price": 350,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2000
         }
       ]
     },
@@ -5068,7 +5219,8 @@
           "detail": "App Store",
           "price": 120,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 600
         }
       ]
     },
@@ -5108,7 +5260,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2500
         }
       ]
     },
@@ -5135,14 +5288,16 @@
           "detail": "App Store",
           "price": 329,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3299
         },
         {
           "name": "Mobil",
           "detail": "App Store",
           "price": 110,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1110
         }
       ]
     },
@@ -5182,7 +5337,8 @@
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         }
       ]
     },
@@ -5202,7 +5358,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 3000
         }
       ]
     },
@@ -5229,7 +5386,8 @@
           "detail": "App Store",
           "price": 1500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 10000
         },
         {
           "name": "Pollo Ultra",
@@ -5256,7 +5414,8 @@
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4500
         },
         {
           "name": "Unlimited",
@@ -5303,7 +5462,8 @@
           "detail": "App Store",
           "price": 199,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1599
         }
       ]
     },
@@ -5323,7 +5483,8 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 500
         }
       ]
     },
@@ -5363,7 +5524,8 @@
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 7000
         }
       ]
     },
@@ -5383,7 +5545,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1300
         }
       ]
     },
@@ -5403,7 +5566,8 @@
           "detail": "App Store",
           "price": 7,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 57
         }
       ]
     },
@@ -5423,7 +5587,8 @@
           "detail": "App Store",
           "price": 410,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4100
         }
       ]
     },
@@ -5443,7 +5608,8 @@
           "detail": "App Store",
           "price": 103,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 440
         }
       ]
     },
@@ -5483,7 +5649,8 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 800
         }
       ]
     },
@@ -5610,7 +5777,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1800
         }
       ]
     },
@@ -5630,7 +5798,8 @@
           "detail": "App Store",
           "price": 36,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 370
         }
       ]
     },
@@ -5650,7 +5819,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2000
         }
       ]
     },
@@ -5690,14 +5860,16 @@
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         },
         {
           "name": "Family",
           "detail": "App Store",
           "price": 720,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 6000
         }
       ]
     },
@@ -5744,7 +5916,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2000
         }
       ]
     },
@@ -5764,7 +5937,8 @@
           "detail": "App Store",
           "price": 60,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 400
         }
       ]
     },
@@ -5784,28 +5958,32 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 2000
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 1300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 13000
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 6000
         },
         {
           "name": "4G Data",
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 6000
         }
       ]
     },
@@ -5825,7 +6003,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 1150
         }
       ]
     },
@@ -5845,14 +6024,78 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 600
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
+          "previousPrice": null,
+          "yearly": 600
+        }
+      ]
+    },
+    {
+      "name": "Meitu",
+      "category": "Yazılım",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/21/21/172121ba-7195-4e07-3e44-ee457cc0a61d/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/",
+      "background": "#F11C48",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 400,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 3000
+        }
+      ]
+    },
+    {
+      "name": "Zyra VPN",
+      "category": "Yazılım",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/f0/8b/c2f08bad-facc-f296-aed8-57a7611c1567/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "background": "#2B244E",
+      "named": true,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 1300,
+          "currency": "TL",
           "previousPrice": null
+        }
+      ]
+    },
+    {
+      "name": "TP-Link Tapo",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/45/ea/1a45ea79-3e4a-3e31-1d3f-dd42a1da0ecc/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/",
+      "background": "#FFFFFF",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 599,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 5999
         }
       ]
     },
@@ -5872,7 +6115,8 @@
           "detail": "App Store",
           "price": 36,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 145
         }
       ]
     }
