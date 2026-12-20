@@ -489,6 +489,76 @@
      "people": 2
     }
    ]
+  },
+  {
+   "app": "Microsoft",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 2
+    }
+   ]
+  },
+  {
+   "app": "Snapchat",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 2
+    }
+   ]
+  },
+  {
+   "app": "Dropbox",
+   "plans": [
+    {
+     "single": "Plus",
+     "group": "Aile",
+     "people": 2
+    }
+   ]
+  },
+  {
+   "app": "Deezer",
+   "plans": [
+    {
+     "single": "Premium",
+     "group": "Aile",
+     "people": 2
+    }
+   ]
+  },
+  {
+   "app": "1Password",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 2
+    }
+   ]
+  },
+  {
+   "app": "Simply Piano",
+   "plans": [
+    {
+     "single": "Bireysel",
+     "group": "Aile",
+     "people": 2
+    }
+   ]
+  },
+  {
+   "app": "Simply Draw",
+   "plans": [
+    {
+     "single": "Premium",
+     "group": "Family",
+     "people": 2
+    }
+   ]
   }
  ],
  "free": [
