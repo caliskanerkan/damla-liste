@@ -3609,7 +3609,7 @@
           "price": 55,
           "currency": "TL",
           "previousPrice": null,
-          "yearly": 330
+          "yearly": 600
         }
       ]
     },
@@ -5918,7 +5918,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "yearly": 2000
+          "yearly": 2300
         }
       ]
     },
@@ -6327,6 +6327,27 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null
+        }
+      ]
+    },
+    {
+      "name": "Speaker Cleaner",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/da/43/01da43c3-54c1-6789-3018-1cf855934488/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#ADD6F9",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 500,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 2000
         }
       ]
     },
