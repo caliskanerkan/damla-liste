@@ -72,13 +72,6 @@
    }
   },
   {
-   "id": "istanbulkart",
-   "name": {
-    "tr": "İstanbulkart Plus",
-    "en": "İstanbulkart Plus"
-   }
-  },
-  {
    "id": "papara",
    "name": {
     "tr": "Papara",
@@ -111,13 +104,6 @@
    "name": {
     "tr": "UPTION",
     "en": "UPTION"
-   }
-  },
-  {
-   "id": "pep",
-   "name": {
-    "tr": "PeP",
-    "en": "PeP"
    }
   },
   {
@@ -323,6 +309,36 @@
    }
   },
   {
+   "id": "hadi-df3703",
+   "owner": "hadi",
+   "name": "Hadi Black",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "tabii",
+    "TOD",
+    "ChatGPT",
+    "Gemini"
+   ],
+   "percent": 50,
+   "cap": 500,
+   "each": 50,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
+   "text": {
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Son ekstren en az 10.000 TL olmalı. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. Your last statement must be at least 10,000 TL. It may have other terms, check its page."
+   }
+  },
+  {
    "id": "cepteteb-cf53d2",
    "owner": "cepteteb",
    "name": "CEPTETEB",
@@ -399,6 +415,51 @@
    }
   },
   {
+   "id": "papara-f0e1a9",
+   "owner": "papara",
+   "name": "Papara",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "tabii",
+    "TOD",
+    "Amazon"
+   ],
+   "percent": 50,
+   "cap": 150,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.papara.com/cashback/platform-cashback",
+   "text": {
+    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "papara-0f23b9",
+   "owner": "papara",
+   "name": "Papara",
+   "apps": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "percent": 25,
+   "cap": 250,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.papara.com/cashback/yapay-zeka-cashback",
+   "text": {
+    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
+   }
+  },
+  {
    "id": "paycell-9bec9e",
    "owner": "paycell",
    "name": "Paycell",
@@ -447,104 +508,6 @@
    "text": {
     "tr": "Başka şartı olabilir, sayfasına bak.",
     "en": "It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "istanbulkart-92248b",
-   "owner": "istanbulkart",
-   "name": "İstanbulkart Plus",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen"
-   ],
-   "percent": 50,
-   "cap": 250,
-   "cash": false,
-   "store": false,
-   "until": "2027-03-31",
-   "page": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2760",
-   "text": {
-    "tr": "Uygulamada kampanya iletisi iznin açık olmalı. Başka şartı olabilir, sayfasına bak.",
-    "en": "Campaign messages must be allowed in the app. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "hadi-df3703",
-   "owner": "hadi",
-   "name": "Hadi Black",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "MUBI",
-    "GAİN",
-    "tabii",
-    "TOD",
-    "ChatGPT",
-    "Gemini"
-   ],
-   "percent": 50,
-   "cap": 500,
-   "each": 50,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Son ekstren en az 10.000 TL olmalı. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. Your last statement must be at least 10,000 TL. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "papara-f0e1a9",
-   "owner": "papara",
-   "name": "Papara",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "tabii",
-    "TOD",
-    "Amazon"
-   ],
-   "percent": 50,
-   "cap": 150,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.papara.com/cashback/platform-cashback",
-   "text": {
-    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "papara-0f23b9",
-   "owner": "papara",
-   "name": "Papara",
-   "apps": [
-    "ChatGPT",
-    "Claude"
-   ],
-   "percent": 25,
-   "cap": 250,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.papara.com/cashback/yapay-zeka-cashback",
-   "text": {
-    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
    }
   },
   {
@@ -677,55 +640,6 @@
    "text": {
     "tr": "Son 90 günde yurt dışı transferin ya da 30.000 TL havalen olmalı. Başka şartı olabilir, sayfasına bak.",
     "en": "Needs a foreign transfer or 30,000 TL of transfers in the last 90 days. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "pep-cok",
-   "owner": "pep",
-   "name": "PeP",
-   "apps": [
-    "Exxen",
-    "Disney+",
-    "ChatGPT",
-    "Spotify",
-    "YouTube",
-    "Netflix"
-   ],
-   "percent": 50,
-   "cap": 480,
-   "per": {
-    "Exxen": {
-     "percent": 50,
-     "cap": 110
-    },
-    "Disney+": {
-     "percent": 50,
-     "cap": 85
-    },
-    "ChatGPT": {
-     "percent": 10,
-     "cap": 150
-    },
-    "Spotify": {
-     "percent": 50,
-     "cap": 30
-    },
-    "YouTube": {
-     "percent": 50,
-     "cap": 30
-    },
-    "Netflix": {
-     "percent": 50,
-     "cap": 75
-    }
-   },
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.peple.com.tr/",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Katılım sayısı sınırlı. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. Places are limited. It may have other terms, check its page."
    }
   }
  ],
