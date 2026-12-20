@@ -1534,7 +1534,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2b/6a/d02b6ab7-8607-3c3c-ed31-16e089725a5d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/a2/ae/f6a2ae7b-e97c-d6c4-944a-efec476f243c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#F3F3F1",
       "named": false,
       "icon": null,
@@ -4801,7 +4801,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/c7/15/d9c715e3-ef0c-c37f-9c3c-386b050d2d4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/59/d0/0a59d0c5-692a-e65d-b2ae-186bce81ff84/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#040505",
       "named": false,
       "icon": null,
@@ -5850,7 +5850,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/69/0a/e5690a12-0dd2-9e5e-107f-4991464cb2f8/AppIcon-production-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/9c/5a/cd9c5af4-0a9e-a895-6dba-c6598ed20ec3/AppIcon-production-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#8217FF",
       "named": false,
       "icon": null,
@@ -6100,6 +6100,216 @@
       ]
     },
     {
+      "name": "Kadro Zili",
+      "category": "Yazılım",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/68/fa/6b68fa3c-a568-d4f1-034a-554a543828b1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#0F2C4C",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 50,
+          "currency": "TL",
+          "previousPrice": null
+        }
+      ]
+    },
+    {
+      "name": "TipsPro AI",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/db/a6/80dba6a9-9c7d-d82a-e9b8-2c15bcb2c0cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "background": "#FFFFFF",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 350,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 3000
+        },
+        {
+          "name": "Subcription",
+          "detail": "App Store",
+          "price": 750,
+          "currency": "TL",
+          "previousPrice": null
+        }
+      ]
+    },
+    {
+      "name": "Tripodia",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/ea/6e/7fea6ec5-0f5e-86c0-03f1-86a22530e1d1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#000000",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 400,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 2500
+        },
+        {
+          "name": "Premium Plus",
+          "detail": "App Store",
+          "price": 500,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 4000
+        }
+      ]
+    },
+    {
+      "name": "Welmi",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/7d/36/167d363d-60a2-e46d-1cff-2e328ee600db/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/",
+      "background": "#FFFFFF",
+      "named": true,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 240,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 2300
+        }
+      ]
+    },
+    {
+      "name": "Wonjo Kids",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/07/1d/f4071dd0-cb4e-1def-78d5-acdd37f321e3/AppIconPencil-0-0-1x_U007epad-0-1-85-220.png/",
+      "background": "#FEC200",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 300,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 1500
+        }
+      ]
+    },
+    {
+      "name": "Janitor",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/e4/37/52e43782-91e9-a102-ee96-8c6b6ee31c45/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/",
+      "background": "#313338",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "+",
+          "detail": "App Store",
+          "price": 700,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 5000
+        }
+      ]
+    },
+    {
+      "name": "6 Tekrar",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/51/0c/f0510c85-1088-56b7-ad74-ed167dfa0df9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/",
+      "background": "#D4FF3A",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 799,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 4999
+        }
+      ]
+    },
+    {
+      "name": "Bookspace",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/8c/89/8b8c890b-372b-0f9e-504b-c32157c5496a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/",
+      "background": "#E04C1A",
+      "named": true,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 250,
+          "currency": "TL",
+          "previousPrice": null
+        }
+      ]
+    },
+    {
+      "name": "Vetopsi",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/3c/c9/823cc950-8cd0-590c-45c3-a53a1036b241/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/",
+      "background": "#319790",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 349,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 3000
+        },
+        {
+          "name": "Veteriner",
+          "detail": "App Store",
+          "price": 349,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 3000
+        }
+      ]
+    },
+    {
       "name": "CARROT Weather",
       "category": "Diğer",
       "more": true,
@@ -6120,5 +6330,11 @@
         }
       ]
     }
-  ]
+  ],
+  "rates": {
+    "date": "2026-12-18",
+    "USD": 51.32,
+    "EUR": 55.03,
+    "GBP": 65.78
+  }
 }
