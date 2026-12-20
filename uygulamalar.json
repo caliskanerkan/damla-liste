@@ -1534,7 +1534,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/a2/ae/f6a2ae7b-e97c-d6c4-944a-efec476f243c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2b/6a/d02b6ab7-8607-3c3c-ed31-16e089725a5d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#F3F3F1",
       "named": false,
       "icon": null,
@@ -2556,7 +2556,8 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 5000
         }
       ]
     },
@@ -6306,6 +6307,26 @@
           "currency": "TL",
           "previousPrice": null,
           "yearly": 3000
+        }
+      ]
+    },
+    {
+      "name": "ThemeKit",
+      "category": "Yazılım",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/d2/d1/29d2d1de-d4ee-2454-33bc-c5be243da454/AppIcon-0-0-1x_U007epad-0-0-0-11-0-0-85-220.png/",
+      "background": "#2E0F39",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "New",
+          "detail": "App Store",
+          "price": 450,
+          "currency": "TL",
+          "previousPrice": null
         }
       ]
     },
