@@ -545,7 +545,8 @@
           "detail": "App Store",
           "price": 410,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "yearly": 4100
         },
         {
           "name": "Premium",
@@ -866,7 +867,7 @@
       "category": "Eğlence",
       "logo": "M3.357.033A3.357 3.357 0 0 0 0 3.39a3.357 3.357 0 0 0 3.357 3.357A3.357 3.357 0 0 0 6.713 3.39 3.357 3.357 0 0 0 3.357.033Zm8.643 0A3.357 3.357 0 0 0 8.645 3.39 3.357 3.357 0 0 0 12 6.746a3.357 3.357 0 0 0 3.357-3.357A3.357 3.357 0 0 0 12 .033Zm-8.643 8.61A3.357 3.357 0 0 0 0 12a3.357 3.357 0 0 0 3.357 3.355A3.357 3.357 0 0 0 6.713 12a3.357 3.357 0 0 0-3.356-3.357Zm8.643 0A3.357 3.357 0 0 0 8.645 12 3.357 3.357 0 0 0 12 15.355 3.357 3.357 0 0 0 15.357 12 3.357 3.357 0 0 0 12 8.643zm8.643 0A3.357 3.357 0 0 0 17.287 12a3.357 3.357 0 0 0 3.356 3.355A3.357 3.357 0 0 0 24 12a3.357 3.357 0 0 0-3.357-3.357Zm-17.286 8.61A3.357 3.357 0 0 0 0 20.612a3.357 3.357 0 0 0 3.357 3.356 3.357 3.357 0 0 0 3.356-3.356 3.357 3.357 0 0 0-3.356-3.357Zm8.643 0a3.357 3.357 0 0 0-3.355 3.358A3.357 3.357 0 0 0 12 23.967a3.357 3.357 0 0 0 3.357-3.356A3.357 3.357 0 0 0 12 17.254z",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/a5/41/38a54104-03c7-2fd5-153c-d9244933d71c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/65/9d/91659da1-f7c3-74f0-25d0-481c6aa3ad58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#00158A",
       "named": false,
       "icon": null,
@@ -3536,7 +3537,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/37/b6/5437b69b-cbd8-333b-9d9b-12b40b852a35/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/56/c9/6256c936-060a-12a1-d8bc-852be85cf0ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -4802,7 +4803,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/59/d0/0a59d0c5-692a-e65d-b2ae-186bce81ff84/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/87/a9/e887a9b3-5819-1af9-d608-7392cb643da6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#040505",
       "named": false,
       "icon": null,
@@ -5127,7 +5128,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/7d/22/857d225c-b601-f7bb-aa0b-235c8071a4dc/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/a0/49/12a049ef-96b3-653e-869a-b2a09fda4386/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/",
       "background": "#0F0E13",
       "named": false,
       "icon": null,
@@ -5370,7 +5371,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/b3/53/a0b3536d-b2d3-a934-3118-cb8b0606e3f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/32/5b/3b325b1b-d486-1752-aff3-0b5cb0b1b55f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#FF4900",
       "named": false,
       "icon": null,
@@ -5515,7 +5516,7 @@
       "more": true,
       "logo": "m19.32 6.076 3.567 6.164A8.835 8.835 0 0 1 24 16.255C24 20.76 20.455 24 15.425 24h-6.85C3.545 24 0 20.76 0 16.255a8.925 8.925 0 0 1 1.102-4.015l3.567-6.164h3.349L3.84 13.342a6.033 6.033 0 0 0-.829 2.869c0 2.869 1.964 4.909 5.651 4.909h6.654c3.709 0 5.662-2.04 5.662-4.909a6.043 6.043 0 0 0-.829-2.869l-4.167-7.266h3.338Zm-8.444 11.509c-1.581 0-2.531-.927-2.531-2.236 0-1.789 1.822-3.349 3.819-3.785L7.473 0h8.182l1.505 2.891h-5.727l3.414 8.345c.295.655.448 1.364.448 2.073 0 2.476-2.455 4.276-4.419 4.276Z",
       "color": "#F12C18",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/1b/d6/691bd6fc-56e4-6fdc-d50f-84413aed39b9/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/6f/78/5b6f788f-3aba-94f4-32d0-2a2b6bbfa5f5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
       "background": "#FF0404",
       "named": false,
       "icon": null,
@@ -5578,7 +5579,7 @@
       "more": true,
       "logo": "M23 1.5q.41 0 .7.3.3.29.3.7v19q0 .41-.3.7-.29.3-.7.3H7q-.41 0-.7-.3-.3-.29-.3-.7V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h5V2.5q0-.41.3-.7.29-.3.7-.3zM6 13.28l1.42 2.66h2.14l-2.38-3.87 2.34-3.8H7.46l-1.3 2.4-.05.08-.04.09-.64-1.28-.66-1.29H2.59l2.27 3.82-2.48 3.85h2.16zM14.25 21v-3H7.5v3zm0-4.5v-3.75H12v3.75zm0-5.25V7.5H12v3.75zm0-5.25V3H7.5v3zm8.25 15v-3h-6.75v3zm0-4.5v-3.75h-6.75v3.75zm0-5.25V7.5h-6.75v3.75zm0-5.25V3h-6.75v3Z",
       "color": "#217346",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/cb/82/1fcb82cb-4536-3ab8-f748-dfdcd7a4deaf/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/ef/d5/4defd553-6098-40e4-631c-f97f3736608d/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/",
       "background": "#F5F6F5",
       "named": false,
       "icon": null,
@@ -5701,7 +5702,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/15/59/c0155985-3a34-dadb-5790-690dfbe75221/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/20/02/9f200217-5df5-6434-0b5a-29b16feefd92/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/",
       "background": "#F68F33",
       "named": false,
       "icon": null,
@@ -5851,7 +5852,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/9c/5a/cd9c5af4-0a9e-a895-6dba-c6598ed20ec3/AppIcon-production-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/6f/61/176f6182-1e70-27e4-031e-9819d8197d99/AppIcon-production-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#8217FF",
       "named": false,
       "icon": null,
@@ -5928,7 +5929,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/d9/d3/fdd9d3b2-1853-2b13-505d-71de45f7db61/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/09/b9/8009b95f-0e47-6e83-e290-0d387602f8b6/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/",
       "background": "#B8E418",
       "named": true,
       "icon": null,
@@ -6204,7 +6205,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/07/1d/f4071dd0-cb4e-1def-78d5-acdd37f321e3/AppIconPencil-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/1e/31/ec1e31f2-7067-c527-e56e-00f828e870e0/AppIconPencil-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#FEC200",
       "named": false,
       "icon": null,
@@ -6348,6 +6349,123 @@
           "currency": "TL",
           "previousPrice": null,
           "yearly": 2000
+        }
+      ]
+    },
+    {
+      "name": "Yuppo",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/7f/8f/c27f8f59-2af6-a5cd-c1ba-2bc6e8439672/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "background": "#FF8133",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium New",
+          "detail": "App Store",
+          "price": 400,
+          "currency": "TL",
+          "previousPrice": null
+        },
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 460,
+          "currency": "TL",
+          "previousPrice": null
+        }
+      ]
+    },
+    {
+      "name": "Astra AI",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/0e/46/740e46a4-e3ba-536a-806d-10c77eef3296/Icon-prod-0-0-1x_U007epad-0-1-0-GLES2_U002c0-85-220.png/",
+      "background": "#1A1A1A",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Plus",
+          "detail": "App Store",
+          "price": 599,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 3850
+        },
+        {
+          "name": "Sigma",
+          "detail": "App Store",
+          "price": 1999,
+          "currency": "TL",
+          "previousPrice": null
+        },
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 2999,
+          "currency": "TL",
+          "previousPrice": null
+        }
+      ]
+    },
+    {
+      "name": "Topograf",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/00/67/c30067d9-2b44-a190-47dc-a4b7474d5e28/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "background": "#FDCC00",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Pro",
+          "detail": "App Store",
+          "price": 250,
+          "currency": "TL",
+          "previousPrice": null
+        },
+        {
+          "name": "Pro Max",
+          "detail": "App Store",
+          "price": 500,
+          "currency": "TL",
+          "previousPrice": null,
+          "yearly": 4000
+        }
+      ]
+    },
+    {
+      "name": "SpotBox",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/63/1c/60631cdb-3a83-b927-a254-a1c271a47ff3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "background": "#FFFFFF",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 400,
+          "currency": "TL",
+          "previousPrice": null
+        },
+        {
+          "name": "King",
+          "detail": "App Store",
+          "price": 400,
+          "currency": "TL",
+          "previousPrice": null
         }
       ]
     },
