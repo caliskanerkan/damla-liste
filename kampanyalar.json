@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20",
+ "updatedAt": "2026-12-21",
  "owned": [
   {
    "id": "vakifbank",
@@ -362,7 +362,7 @@
    "cap": 300,
    "cash": false,
    "store": false,
-   "until": "2027-01-24",
+   "until": "2027-01-25",
    "open": true,
    "page": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
    "text": {
