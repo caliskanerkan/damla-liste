@@ -1,6 +1,6 @@
 {
   "country": "TR",
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "services": [
     {
       "name": "Netflix",
@@ -17,21 +17,24 @@
           "detail": "Tek ekran",
           "price": 260,
           "currency": "TL",
-          "previousPrice": 190
+          "previousPrice": 190,
+          "checked": "2026-12-22"
         },
         {
           "name": "Standart",
           "detail": "2 ekran",
           "price": 390,
           "currency": "TL",
-          "previousPrice": 290
+          "previousPrice": 290,
+          "checked": "2026-12-22"
         },
         {
           "name": "Özel",
           "detail": "4 ekran, 4K",
           "price": 500,
           "currency": "TL",
-          "previousPrice": 380
+          "previousPrice": 380,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -50,21 +53,24 @@
           "detail": "Müzik yok",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Bireysel",
           "detail": "App Store",
           "price": 160,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Aile",
           "detail": "App Store",
           "price": 320,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         }
       ]
     },
@@ -83,28 +89,32 @@
           "detail": "1 hesap",
           "price": 60,
           "currency": "TL",
-          "previousPrice": 55
+          "previousPrice": 55,
+          "checked": "2026-12-22"
         },
         {
           "name": "Bireysel",
           "detail": "1 hesap",
           "price": 115,
           "currency": "TL",
-          "previousPrice": 99
+          "previousPrice": 99,
+          "checked": "2026-12-22"
         },
         {
           "name": "Duo",
           "detail": "2 hesap",
           "price": 159,
           "currency": "TL",
-          "previousPrice": 135
+          "previousPrice": 135,
+          "checked": "2026-12-22"
         },
         {
           "name": "Aile",
           "detail": "6 hesap",
           "price": 199,
           "currency": "TL",
-          "previousPrice": 165
+          "previousPrice": 165,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -122,21 +132,24 @@
           "detail": "Apple TV dahil",
           "price": 50,
           "currency": "TL",
-          "previousPrice": 40
+          "previousPrice": 40,
+          "checked": "2026-12-22"
         },
         {
           "name": "200 GB",
           "detail": "Aileyle paylaşılır",
           "price": 170,
           "currency": "TL",
-          "previousPrice": 130
+          "previousPrice": 130,
+          "checked": "2026-12-22"
         },
         {
           "name": "2 TB",
           "detail": "Aileyle paylaşılır",
           "price": 550,
           "currency": "TL",
-          "previousPrice": 400
+          "previousPrice": 400,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -155,7 +168,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Plus",
@@ -163,6 +177,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 10000
         },
         {
@@ -170,7 +185,8 @@
           "detail": "App Store",
           "price": 5300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -179,7 +195,7 @@
       "category": "Yapay zekâ",
       "logo": "m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z",
       "color": "#D97757",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/5d/b8/ad5db814-52e0-ccd6-d3f4-d145aedbf0c4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/93/c5/2d93c5a2-6630-7f75-9dca-6e63643ad222/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
       "background": "#DA704D",
       "named": false,
       "icon": null,
@@ -189,21 +205,24 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Pro web",
           "detail": "Vergi hariç",
           "price": 20,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Max",
           "detail": "App Store",
           "price": 7000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -222,7 +241,8 @@
           "detail": "Kargo ve Prime Video",
           "price": 100,
           "currency": "TL",
-          "previousPrice": 70
+          "previousPrice": 70,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -237,11 +257,20 @@
       "icon": null,
       "plans": [
         {
-          "name": "Premium",
-          "detail": "App Store",
+          "name": "Reklamlı",
+          "detail": "Reklamlı, yalnızca web",
+          "price": 250,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        },
+        {
+          "name": "Reklamsız",
+          "detail": "4K",
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4499
         }
       ]
@@ -257,19 +286,29 @@
       "icon": null,
       "plans": [
         {
+          "name": "Reklamlı Temel",
+          "detail": "Reklamlı, yalnızca web",
+          "price": 200,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        },
+        {
           "name": "Standart",
-          "detail": "App Store",
+          "detail": "2 ekran",
           "price": 260,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2600
         },
         {
-          "name": "Premium",
-          "detail": "App Store",
+          "name": "Özel",
+          "detail": "4 ekran, 4K",
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3550
         }
       ]
@@ -289,21 +328,24 @@
           "detail": "1 hesap",
           "price": 50,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Bireysel",
           "detail": "1 hesap",
           "price": 90,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Aile",
           "detail": "6 hesap",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -323,6 +365,7 @@
           "price": 85,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 840
         },
         {
@@ -330,7 +373,8 @@
           "detail": "App Store",
           "price": 130,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -339,7 +383,7 @@
       "category": "Yapay zekâ",
       "logo": "M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81",
       "color": "#8E75B2",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -350,6 +394,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         },
         {
@@ -357,14 +402,40 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Ultra",
           "detail": "App Store",
           "price": 5000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        },
+        {
+          "name": "Plus web",
+          "detail": "Web",
+          "price": 200,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        },
+        {
+          "name": "Pro web",
+          "detail": "Web",
+          "price": 870,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        },
+        {
+          "name": "Ultra web",
+          "detail": "Web",
+          "price": 4750,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -383,21 +454,24 @@
           "detail": "Dizi ve program",
           "price": 275,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Reklamsız",
           "detail": "Dizi ve program",
           "price": 388,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Spor",
           "detail": "Maçlar dahil",
           "price": 486,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -416,21 +490,24 @@
           "detail": "Aylık",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Extra",
           "detail": "Aylık",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Deluxe",
           "detail": "Aylık",
           "price": 710,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -439,7 +516,7 @@
       "category": "Eğlence",
       "logo": "M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/2f/e48f2fcc-d17c-0f27-1cb0-dec11d4cf809/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/99/d8/e099d857-79d4-9953-5138-c2496707b9e3/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
       "background": "#000000",
       "named": false,
       "icon": null,
@@ -449,21 +526,24 @@
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Premium+",
           "detail": "App Store",
           "price": 2150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         }
       ]
     },
@@ -483,6 +563,7 @@
           "price": 190,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1360
         }
       ]
@@ -503,6 +584,7 @@
           "price": 240,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1920
         },
         {
@@ -511,6 +593,7 @@
           "price": 340,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3400
         }
       ]
@@ -530,7 +613,8 @@
           "detail": "App Store",
           "price": 56,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Bireysel",
@@ -538,6 +622,7 @@
           "price": 330,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3300
         },
         {
@@ -546,6 +631,7 @@
           "price": 410,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4100
         },
         {
@@ -554,6 +640,7 @@
           "price": 720,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 7200
         }
       ]
@@ -574,6 +661,7 @@
           "price": 170,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1210
         }
       ]
@@ -593,21 +681,24 @@
           "detail": "Dizi ve film",
           "price": 129,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Spor",
           "detail": "Süper Lig yok",
           "price": 399,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Süper Lig",
           "detail": "App Store",
           "price": 1599,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -626,28 +717,32 @@
           "detail": "Aylık",
           "price": 269,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Premium",
           "detail": "Aylık",
           "price": 409,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "PC",
           "detail": "Aylık",
           "price": 419,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Ultimate",
           "detail": "Aylık",
           "price": 529,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -667,7 +762,7 @@
       "category": "Yazılım",
       "logo": "M24.189 6.442V2.671l-4.535 2.383V4.91c.002-1.505-1.078-2.411-2.638-2.411H2.64C.993 2.5 0 3.407 0 4.91V8.72L6.354 12 0 15.316v3.8C0 20.595 1 21.5 2.64 21.5h14.373c1.56 0 2.639-.907 2.639-2.382v-.197l4.536 2.409v-3.828L13.64 12 24.19 6.443zM9.982 13.873l7.797 4.083H2.157l7.825-4.083zm7.741-7.828l-7.742 4.057-7.825-4.057h15.567z",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/48/2d/d4482d7c-f7a5-766b-2a1f-44eca137af13/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -678,6 +773,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1200
         },
         {
@@ -685,7 +781,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -704,14 +801,16 @@
           "detail": "App Store",
           "price": 48,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Aile",
           "detail": "App Store",
           "price": 80,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -730,7 +829,8 @@
           "detail": "App Store",
           "price": 249,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -749,7 +849,8 @@
           "detail": "Apple TV dahil",
           "price": 299,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -769,6 +870,7 @@
           "price": 110,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 660
         },
         {
@@ -777,6 +879,7 @@
           "price": 220,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1800
         }
       ]
@@ -797,6 +900,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 10000
         },
         {
@@ -804,7 +908,8 @@
           "detail": "App Store",
           "price": 10000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -813,7 +918,7 @@
       "category": "Yapay zekâ",
       "logo": "M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/08/49/790849c8-5fc2-2e63-83b1-75046922cdfa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/c2/1b/d3c21b38-e64c-29a7-0779-da58cd980db0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
       "background": "#000000",
       "named": false,
       "icon": null,
@@ -823,7 +928,8 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "SuperGrok",
@@ -831,6 +937,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 13000
         },
         {
@@ -838,7 +945,8 @@
           "detail": "App Store",
           "price": 13000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -858,6 +966,7 @@
           "price": 130,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         }
       ]
@@ -878,6 +987,7 @@
           "price": 229,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1980
         }
       ]
@@ -897,6 +1007,7 @@
           "price": 98,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 950
         },
         {
@@ -905,6 +1016,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1200
         },
         {
@@ -913,6 +1025,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -933,6 +1046,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         },
         {
@@ -941,6 +1055,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 13000
         }
       ]
@@ -950,7 +1065,7 @@
       "category": "Eğlence",
       "logo": "M9.317 9.451c.045.073.123.12.212.12.06 0 .116-.021.158-.057l.015-.012c.39-.325.741-.66 1.071-1.017 3.209-3.483 1.335-7.759 1.32-7.799-.09-.21-.03-.459.15-.594.195-.135.435-.12.615.033 10.875 10.114 7.995 17.818 7.785 18.337-.87 3.141-4.335 5.414-8.444 5.53-.138.008-.242.008-.363.008-4.852 0-8.977-2.989-8.977-6.807v-.06c0-5.297 4.795-10.522 5.009-10.744.136-.149.345-.195.525-.105.18.076.297.255.291.451-.043 1.036.167 1.935.631 2.7v.015l.002.001z",
       "color": "#FF6B6B",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/a5/23/daa52316-4122-2ec4-9abc-bc3c43fe2d90/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/3c/93/6e3c9361-b13a-416f-7cf6-e422866eee78/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/",
       "background": "#CD140A",
       "named": false,
       "icon": null,
@@ -971,7 +1086,8 @@
           "detail": "1 hesap",
           "price": 70,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -990,7 +1106,8 @@
           "detail": "Tek kanal",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1010,6 +1127,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         },
         {
@@ -1017,7 +1135,8 @@
           "detail": "App Store",
           "price": 135,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1026,7 +1145,7 @@
       "category": "Eğlence",
       "logo": null,
       "color": "#FF501C",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/0b/06/240b061c-7c39-82a6-f69e-692f799395ea/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/d6/88/54d6887c-1a92-9c6b-bdf0-ded7b642c149/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#F5F5F6",
       "named": false,
       "icon": null,
@@ -1036,14 +1155,16 @@
           "detail": "1 hesap",
           "price": 330,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Aile",
           "detail": "2 hesap",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1062,14 +1183,16 @@
           "detail": "App Store",
           "price": 75,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Aile",
           "detail": "App Store",
           "price": 120,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1088,7 +1211,8 @@
           "detail": "App Store",
           "price": 70,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Mega Fan",
@@ -1096,6 +1220,7 @@
           "price": 90,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 749
         }
       ]
@@ -1114,21 +1239,24 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Pro+",
           "detail": "App Store",
           "price": 1800,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Max",
           "detail": "App Store",
           "price": 4000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1147,7 +1275,8 @@
           "detail": "Aylık",
           "price": 99,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1166,7 +1295,8 @@
           "detail": "Aylık",
           "price": 399,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1185,7 +1315,8 @@
           "detail": "Aylık",
           "price": 70,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1204,7 +1335,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1213,7 +1345,7 @@
       "category": "Diğer",
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/a8/a5/3aa8a519-dd09-1b37-4850-01fbcfa2a53f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/3b/91/ea3b9151-389b-8b32-cbf6-9e1789c5ff35/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -1224,6 +1356,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 549
         },
         {
@@ -1231,7 +1364,8 @@
           "detail": "App Store",
           "price": 120,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1263,6 +1397,7 @@
           "price": 779,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 7800
         }
       ]
@@ -1282,14 +1417,16 @@
           "detail": "App Store",
           "price": 120,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Aile",
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1308,7 +1445,8 @@
           "detail": "App Store",
           "price": 390,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1328,7 +1466,8 @@
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1348,7 +1487,8 @@
           "detail": "App Store",
           "price": 60,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1369,6 +1509,7 @@
           "price": 359,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1600
         }
       ]
@@ -1391,7 +1532,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/21/15/472115f9-055f-4ffd-26ad-fb2dd85c69b5/Yettie_App_Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/06/14/b0061446-3b01-a83d-acdd-0154aef57a49/Yettie_App_Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -1414,6 +1555,7 @@
           "price": 380,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3199
         },
         {
@@ -1421,7 +1563,8 @@
           "detail": "App Store",
           "price": 490,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1442,6 +1585,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         },
         {
@@ -1449,7 +1593,8 @@
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1469,7 +1614,8 @@
           "detail": "App Store",
           "price": 379,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1513,7 +1659,8 @@
           "detail": "App Store",
           "price": 230,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1582,6 +1729,7 @@
           "price": 67,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 300
         }
       ]
@@ -1603,6 +1751,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         },
         {
@@ -1611,6 +1760,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 15000
         }
       ]
@@ -1632,6 +1782,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         }
       ]
@@ -1642,7 +1793,7 @@
       "more": true,
       "logo": "M12 0C5.376 0 0 5.376 0 12s5.376 12 12 12 12-5.376 12-12S18.624 0 12 0zm11.52 12c0 .408-.023.792-.072 1.176l-2.04-.24c.024-.312.05-.624.05-.936 0-.288-.025-.6-.05-.888l2.04-.24c.072.384.072.744.072 1.128zM.479 12c0-.384.024-.769.049-1.152l2.04.24c-.024.312-.047.6-.047.912s.023.6.047.912l-2.04.24C.479 12.769.479 12.384.479 12zm20.472-3.096l1.921-.72c.264.72.433 1.464.552 2.232l-2.04.24c-.097-.6-.24-1.2-.433-1.752zM21 12c0 .6-.072 1.176-.167 1.752l-2.017-.455c.071-.409.119-.841.119-1.297s-.048-.912-.119-1.344l2.017-.457c.118.577.167 1.177.167 1.801zm-9 6.456C8.435 18.455 5.545 15.565 5.544 12 5.545 8.435 8.435 5.545 12 5.544c3.565.001 6.455 2.891 6.456 6.456.008 3.559-2.871 6.448-6.429 6.456H12zM12.216 21v-2.064c.885-.029 1.756-.224 2.568-.575l.888 1.872c-1.09.482-2.264.742-3.456.767zm-3.936-.791l.912-1.873c.792.359 1.656.575 2.568.6V21c-1.202-.023-2.386-.293-3.48-.791zM3 12c0-.624.072-1.224.192-1.824l2.016.456c-.098.45-.146.908-.144 1.368 0 .432.048.864.12 1.272l-2.016.455C3.051 13.159 2.994 12.58 3 12zm8.76-9v2.064c-.877.029-1.74.224-2.544.576l-.888-1.871C9.411 3.291 10.577 3.03 11.76 3zm3.935.792l-.911 1.872c-.809-.363-1.682-.559-2.568-.576V3.024c1.248 0 2.424.288 3.479.768zm5.088 4.656c-.231-.56-.513-1.098-.84-1.608l1.681-1.152c.407.648.768 1.32 1.056 2.04l-1.897.72zm-.07 1.296l-2.018.456c-.23-.85-.621-1.648-1.151-2.352l1.632-1.295c.72.959 1.248 2.015 1.537 3.191zm-3.457-2.256c-.572-.667-1.264-1.22-2.04-1.633l.912-1.871c1.056.549 1.993 1.299 2.76 2.208l-1.632 1.296zm-.6-3.744l.96-1.824c.672.384 1.295.816 1.896 1.32L18.145 4.8c-.461-.401-.959-.754-1.489-1.056zm-.408-.216c-.54-.266-1.102-.483-1.68-.648l.504-1.992c.744.216 1.464.48 2.159.84l-.983 1.8zm-2.16-.768c-.6-.144-1.2-.216-1.824-.239V.479c.793.024 1.584.12 2.328.289l-.504 1.992zm-2.28-.239c-.605.021-1.207.094-1.8.216L9.528.744c.72-.168 1.487-.265 2.28-.265v2.042zm-2.28.334c-.586.167-1.156.384-1.704.649l-.96-1.824c.691-.343 1.415-.616 2.16-.816l.504 1.991zm-2.112.865c-.529.294-1.027.64-1.488 1.032L4.56 3.216c.6-.504 1.224-.936 1.896-1.319l.96 1.823zm.48.264l.888 1.871c-.792.408-1.464.96-2.04 1.608L5.136 6.168c.775-.895 1.711-1.636 2.76-2.184zM4.848 6.552l1.608 1.295c-.53.705-.921 1.503-1.152 2.353l-2.016-.456c.312-1.2.84-2.28 1.56-3.192zM3.24 8.4l-1.92-.72c.287-.72.648-1.416 1.08-2.04l1.68 1.176c-.341.494-.623 1.025-.84 1.584zm-.168.455c-.192.577-.36 1.152-.432 1.776L.6 10.393c.12-.769.288-1.537.553-2.257l1.919.719zm-.456 4.513c.096.6.239 1.2.432 1.776l-1.92.72c-.271-.728-.456-1.485-.552-2.257l2.04-.239zm.624 2.208c.239.576.528 1.104.84 1.607L2.4 18.336c-.435-.629-.797-1.306-1.08-2.016l1.92-.744zm.024-1.392l2.017-.456c.216.864.624 1.681 1.128 2.376L4.8 17.4c-.725-.957-1.247-2.051-1.536-3.216zm3.432 2.28c.577.672 1.272 1.248 2.064 1.656l-.912 1.872c-1.063-.557-2.009-1.315-2.784-2.232l1.632-1.296zm.72 3.815l-.96 1.825c-.674-.376-1.31-.819-1.896-1.321l1.368-1.535c.456.407.936.744 1.488 1.031zm.408.217c.528.264 1.104.48 1.705.647l-.504 1.992c-.747-.196-1.471-.469-2.16-.815l.959-1.824zm2.16.768c.576.12 1.176.193 1.8.217v2.039c-.774-.026-1.544-.114-2.305-.264l.505-1.992zm2.28.216c.605-.021 1.207-.094 1.801-.217l.479 1.992c-.749.168-1.513.264-2.28.287V21.48zm2.257-.336c.586-.165 1.155-.382 1.703-.647l.96 1.824c-.688.35-1.412.623-2.159.815l-.504-1.992zm2.086-.865c.528-.287 1.032-.647 1.488-1.031l1.369 1.535c-.588.502-1.223.945-1.896 1.321l-.961-1.825zm-.479-.263l-.888-1.871c.788-.414 1.489-.977 2.064-1.656l1.606 1.296c-.778.91-1.722 1.668-2.782 2.231zm3.071-2.592l-1.607-1.296c.532-.708.916-1.517 1.128-2.376l2.017.456c-.311 1.157-.831 2.248-1.538 3.216zM20.76 15.6l1.92.721c-.288.72-.648 1.392-1.079 2.04l-1.682-1.177c.337-.504.624-1.032.841-1.584zm.168-.455c.192-.553.336-1.152.433-1.752l2.039.239c-.11.761-.294 1.508-.551 2.232l-1.921-.719zm.456-9.841l-1.681 1.152c-.358-.49-.76-.947-1.199-1.368l1.368-1.536c.552.552 1.056 1.128 1.512 1.752zM4.2 3.528l1.368 1.536c-.456.408-.84.864-1.2 1.368l-1.68-1.176c.431-.636.94-1.216 1.512-1.728zM2.664 18.744l1.68-1.152c.36.48.769.937 1.2 1.369l-1.368 1.535c-.548-.545-1.054-1.131-1.512-1.752zm17.16 1.729l-1.368-1.537c.432-.407.841-.863 1.199-1.344l1.682 1.176c-.457.6-.961 1.175-1.513 1.705z",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/11/3e/db113e57-2d91-0f74-4769-7175714da294/app-icon-production-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/b6/e1/98b6e1b3-39e6-cdba-006b-66d702f042d5/app-icon-production-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -1653,6 +1804,7 @@
           "price": 88,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         },
         {
@@ -1661,6 +1813,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         }
       ]
@@ -1682,6 +1835,7 @@
           "price": 73,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 440
         }
       ]
@@ -1702,14 +1856,16 @@
           "detail": "App Store",
           "price": 18,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Go+",
           "detail": "App Store",
           "price": 39,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1730,6 +1886,7 @@
           "price": 110,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 950
         },
         {
@@ -1738,6 +1895,7 @@
           "price": 285,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2350
         },
         {
@@ -1746,6 +1904,7 @@
           "price": 449,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3799
         }
       ]
@@ -1766,7 +1925,8 @@
           "detail": "App Store",
           "price": 520,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1787,6 +1947,7 @@
           "price": 119,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 549
         },
         {
@@ -1795,6 +1956,7 @@
           "price": 179,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 849
         },
         {
@@ -1803,6 +1965,7 @@
           "price": 279,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1199
         }
       ]
@@ -1824,6 +1987,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 590
         },
         {
@@ -1832,6 +1996,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1480
         }
       ]
@@ -1851,7 +2016,8 @@
           "detail": "Xbox",
           "price": 220,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1870,28 +2036,32 @@
           "detail": "Resmî site",
           "price": 10,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Standard",
           "detail": "Resmî site",
           "price": 30,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Pro",
           "detail": "Resmî site",
           "price": 60,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Mega",
           "detail": "Resmî site",
           "price": 120,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         }
       ]
     },
@@ -1924,6 +2094,7 @@
           "price": 1110,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 11000
         },
         {
@@ -1931,7 +2102,8 @@
           "detail": "App Store",
           "price": 2250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Premium",
@@ -1939,6 +2111,7 @@
           "price": 4450,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 44000
         }
       ]
@@ -1971,7 +2144,8 @@
           "detail": "App Store",
           "price": 220,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1981,7 +2155,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/27/44/6f2744f2-81d0-a619-523a-e9ccb8cb4948/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/bb/88/16bb88d1-33c2-4763-059e-a41f06a708c0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/",
       "background": "#018DFF",
       "named": false,
       "icon": null,
@@ -1992,6 +2166,7 @@
           "price": 499,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2499
         }
       ]
@@ -2013,6 +2188,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 850
         },
         {
@@ -2021,6 +2197,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 750
         }
       ]
@@ -2103,7 +2280,7 @@
       "more": true,
       "logo": "M11.705 2.349a4.874 4.874 0 00-4.39 2.797L6.033 7.893h14.606c.41 0 .692.308.692.668 0 .359-.282.666-.692.666H2.592L0 14.772h2.824c-.796 1.72-1.002 2.567-1.002 3.26 0 2.105 1.72 3.62 4.416 3.62h8.239c1.771 0 3.337-1.412 3.337-3.03 0-1.411-1.206-2.515-2.772-2.515H5.596c-.873 0-1.284-.59-.924-1.335h11.859c4.004 0 7.469-3.029 7.469-6.802 0-3.183-2.618-5.621-6.16-5.621z",
       "color": "#DA3940",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/53/df/1f53dfad-8170-5e31-788c-c52755d7ca88/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/1e/f7/de1ef767-a0af-06bd-bc6e-3bb6ec6fcc9f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#D93940",
       "named": false,
       "icon": null,
@@ -2114,6 +2291,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4000
         }
       ]
@@ -2135,6 +2313,7 @@
           "price": 135,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 829
         }
       ]
@@ -2145,7 +2324,7 @@
       "more": true,
       "logo": "M8.222 5.393c0 .239-.02.637-.256.895-.257.24-.652.259-.888.259H4.552c-.73 0-1.165 0-1.46.04-.159.02-.356.1-.455.14-.04.019-.04 0-.02-.02L8.38.796c.02-.02.04-.02.02.02-.04.099-.118.298-.138.457-.04.298-.04.736-.04 1.472v2.647zm5.348 17.869c-.67-.438-1.026-1.015-1.164-1.373a2.924 2.924 0 01-.217-1.095 3.007 3.007 0 013-3.004c.493 0 .888.398.888.895a.88.88 0 01-.454.776c-.099.06-.237.1-.336.12-.098.02-.473.06-.65.218-.198.16-.356.418-.356.697 0 .298.118.577.316.776.355.358.829.557 1.342.557a2.436 2.436 0 002.427-2.447c0-1.214-.809-2.29-1.875-2.766-.158-.08-.414-.14-.651-.2a8.04 8.04 0 00-.592-.1c-.829-.1-2.901-.755-3.04-2.605 0 0-.611 2.785-1.835 3.54-.118.06-.276.12-.454.16-.177.04-.374.06-.434.06-1.993.12-4.105-.517-5.565-2.03 0 0-.987-.815-1.5-3.103-.118-.558-.355-1.553-.493-2.488-.06-.338-.08-.597-.099-.836 0-.975.592-1.631 1.342-1.73h4.026c.69 0 1.086-.18 1.342-.42.336-.317.415-.775.415-1.312V1.354C9.05.617 9.703 0 10.669 0h.474c.197 0 .434.02.651.04.158.02.296.06.533.12 1.204.298 1.46 1.532 1.46 1.532s2.27.398 3.415.597c1.085.199 3.77.378 4.282 3.104 1.204 6.487.474 12.775.415 12.775-.849 6.129-5.901 5.83-5.901 5.83a4.1 4.1 0 01-2.428-.736zm4.54-13.034c-.652-.06-1.204.2-1.402.697-.04.1-.079.219-.059.278.02.06.06.08.099.1.237.12.631.179 1.204.239.572.06.967.1 1.223.06.04 0 .08-.02.119-.08.04-.06.02-.18.02-.28-.06-.536-.553-.934-1.204-1.014z",
       "color": "#00A82D",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/35/de/5335de93-4d12-4737-42f6-fbdf54256e07/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/82/48/af8248e9-4f2e-56a5-1c87-1ec78e0e48c3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -2156,6 +2335,7 @@
           "price": 360,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3500
         }
       ]
@@ -2177,6 +2357,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1999
         }
       ]
@@ -2198,6 +2379,7 @@
           "price": 130,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1200
         }
       ]
@@ -2243,6 +2425,7 @@
           "price": 349,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1470
         }
       ]
@@ -2263,7 +2446,8 @@
           "detail": "App Store",
           "price": 190,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -2283,7 +2467,8 @@
           "detail": "App Store",
           "price": 350,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -2293,7 +2478,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/c5/28/ccc5281a-8ed4-f3d0-dd7b-ab0e07edf5a0/AppIcon-Default-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/df/1b/6ddf1ba7-d412-de97-73c6-79533d2bf596/AppIcon-Seasonal-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#FE4D01",
       "named": false,
       "icon": null,
@@ -2305,7 +2490,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/9e/34/e59e34d7-2d8b-6142-30ae-df03a5a3b5dd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/78/cc/8078cc48-9129-24ec-73c0-ae01c4c44756/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#FFC000",
       "named": true,
       "icon": null,
@@ -2316,6 +2501,7 @@
           "price": 440,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1870
         }
       ]
@@ -2326,7 +2512,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/2d/d5/a62dd557-b569-1fec-3c6b-fbae21e9f565/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/37/a6/4037a6f2-cf65-37af-78d4-33081926a78b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#2C2E4F",
       "named": false,
       "icon": null,
@@ -2338,7 +2524,7 @@
       "more": true,
       "logo": "M4.6035 0v24h4.9317V0zm9.8613 0v24h4.9317V0z",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/c6/05/dfc6053c-72e6-341a-bfbf-f6a0a1e50bc3/AppIcon-Prod-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/93/3f/e4933f8d-3656-0463-7ab4-f19e92c91117/AppIcon-Prod-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#FAFAFA",
       "named": false,
       "icon": null,
@@ -2349,6 +2535,7 @@
           "price": 1200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 10000
         }
       ]
@@ -2370,6 +2557,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2500
         },
         {
@@ -2378,6 +2566,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 8000
         },
         {
@@ -2386,6 +2575,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 10000
         }
       ]
@@ -2407,6 +2597,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3500
         }
       ]
@@ -2428,6 +2619,7 @@
           "price": 310,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         }
       ]
@@ -2449,6 +2641,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -2471,7 +2664,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/de/ae/c3deae54-cb26-75d9-a608-b3e8b1154902/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/9e/34/249e34a3-f2d4-4414-6592-080b94610b57/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-85-220.png/",
       "background": "#0088FF",
       "named": false,
       "icon": null,
@@ -2494,6 +2687,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2000
         },
         {
@@ -2502,6 +2696,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         },
         {
@@ -2510,6 +2705,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 15000
         }
       ]
@@ -2530,14 +2726,16 @@
           "detail": "App Store",
           "price": 285,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 359,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -2558,6 +2756,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         }
       ]
@@ -2578,14 +2777,16 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "All Access",
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -2606,6 +2807,7 @@
           "price": 245,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2450
         },
         {
@@ -2614,6 +2816,7 @@
           "price": 1560,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 14499
         }
       ]
@@ -2635,6 +2838,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2500
         },
         {
@@ -2643,6 +2847,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 8000
         }
       ]
@@ -2664,6 +2869,7 @@
           "price": 49,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 440
         }
       ]
@@ -2684,7 +2890,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Pro I",
@@ -2692,6 +2899,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         },
         {
@@ -2700,6 +2908,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 10000
         },
         {
@@ -2708,6 +2917,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 15000
         }
       ]
@@ -2753,6 +2963,7 @@
           "price": 439,
           "currency": "TL",
           "previousPrice": 179,
+          "checked": "2026-12-21",
           "yearly": 1950
         },
         {
@@ -2761,6 +2972,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2950
         }
       ]
@@ -2771,7 +2983,7 @@
       "more": true,
       "logo": "M6.76 2.489c1.473 0 2.672 1.16 2.716 2.607q.002 1.622.001 3.244c0 .572-.416 1.2-1.045 1.4-.63.202-1.013-.431-1.044-.975q-.002-1.794-.001-3.587a.624.624 0 0 0-.71-.615c-.375.047-.704.105-1.048.159l-.32.058q-1.33.253-2.122.584c-.338.142-.584.287-.737.423-.096.085-.133.141-.14.177-.041.167-.044.286-.069.449-.047.45-.057.749-.083 1.176l-.018.453c-.041 1.41-.049 2.343-.049 3.648.007 1.219.019 2.056.047 3.192.016.69.044 1.229.074 1.913q.02.348.046.696c.013.218.038.384.058.588q.025.026.053.05c.137.116.377.252.716.39q.495.203 1.212.39c.344.095.68.161 1.001.234.497.104.88.165 1.36.248a.626.626 0 0 0 .72-.512c.008-.033.006-.067.009-.1v-2.091a5.57 5.57 0 0 1 2.688-4.76l2.693-1.559a3.51 3.51 0 0 0 1.759-2.926c.005-.734.002-1.468.002-2.202 0-1.485 1.216-2.69 2.717-2.69q.22 0 .438.036c.506.08.85.148 1.323.236.268.052.478.102.744.16.139.032.271.065.415.1l.264.07c2.073.56 3.168 1.302 3.322 2.444.022.16.031.285.048.437q.023.28.043.56c.034.503.049.91.073 1.418.023.553.032.982.047 1.527l.019.914c.012.75.015 1.337.018 2.082l-.003.941q-.006.635-.015 1.27-.01.506-.026 1.012c-.011.387-.028.681-.044 1.053q-.015.263-.033.524c-.01.153-.026.305-.039.457-.014.167-.036.297-.056.462q-.02.138-.052.273c-.297 1.233-1.592 2.017-3.886 2.553-.243.058-.515.11-.733.156-.293.059-.52.094-.796.143q-.341.055-.682.104c-1.486.213-2.864-.807-3.078-2.277a3 3 0 0 1-.025-.256c-.007-1.09-.003-2.18-.003-3.269 0-.571.506-1.273 1.045-1.4s1.012.432 1.043.976c.004 1.188.002 2.376.002 3.564.003.38.341.67.717.614.335-.045.572-.09.872-.138.284-.048.5-.096.776-.149.249-.05.437-.102.679-.158.183-.046.322-.088.491-.135.116-.033.23-.072.344-.108.102-.034.201-.073.302-.109q.13-.051.258-.107c.073-.032.143-.07.214-.105.079-.039.134-.082.208-.127q.19-.137.219-.252c.091-.44.106-.946.134-1.327.09-1.976.081-3.96.064-5.744-.013-.934-.031-1.647-.058-2.548l-.031-.783c-.018-.403-.04-.715-.062-1.089-.01-.165-.029-.329-.043-.493l-.015-.128-.047-.044c-.136-.116-.375-.251-.713-.39q-.765-.313-2.063-.59c-.58-.124-1.01-.193-1.518-.282a.625.625 0 0 0-.726.564c-.005.713-.002 1.427-.002 2.14a5.57 5.57 0 0 1-2.689 4.759q-1.344.783-2.692 1.559a3.51 3.51 0 0 0-1.76 2.927v2.201q0 .217-.037.435c-.242 1.465-1.64 2.46-3.12 2.22-.366-.058-.646-.112-1.004-.176-.284-.052-.501-.101-.766-.155-.33-.068-.666-.16-.966-.234C1.52 20.31.421 19.57.255 18.434c-.038-.263-.047-.454-.075-.718-.033-.407-.047-.72-.07-1.12-.03-.593-.044-1.076-.063-1.677-.025-.877-.032-1.546-.043-2.391l-.003-.495L0 11.65l.002-.85c.004-.806.016-1.426.035-2.214.008-.305.022-.61.033-.916.011-.305.034-.61.052-.915.015-.24.037-.423.057-.653.013-.123.033-.246.049-.369.01-.077.029-.152.043-.228.272-1.18 1.41-1.955 3.4-2.48.249-.07.443-.106.679-.163.195-.043.391-.079.587-.118q.232-.043.466-.082c.24-.04.424-.065.654-.101l.342-.047q.18-.024.36-.024",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/24/8d/a8248da3-6357-44a5-0f5d-8f14ee2c7c5e/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/c7/3e/e7c73e95-b103-020a-d6e1-33124866800b/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/",
       "background": "#000000",
       "named": false,
       "icon": null,
@@ -2782,6 +2994,7 @@
           "price": 30,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 160
         }
       ]
@@ -2802,14 +3015,16 @@
           "detail": "Resmî site",
           "price": 25,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Business",
           "detail": "Resmî site",
           "price": 50,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         }
       ]
     },
@@ -2829,14 +3044,16 @@
           "detail": "Resmî site",
           "price": 20,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Pro",
           "detail": "Resmî site",
           "price": 100,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -2856,14 +3073,16 @@
           "detail": "Resmî site",
           "price": 9,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Business+",
           "detail": "Resmî site",
           "price": 18,
           "currency": "USD",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -2884,6 +3103,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         },
         {
@@ -2892,6 +3112,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         }
       ]
@@ -2914,7 +3135,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/9f/22/a79f2261-1400-68e0-6f36-c6614dd5ab49/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/78/fb/9278fbfb-cdda-1dcc-ac2f-285f6a41625e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
       "background": "#030401",
       "named": false,
       "icon": null,
@@ -2925,6 +3146,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2000
         }
       ]
@@ -2946,6 +3168,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         }
       ]
@@ -2966,7 +3189,8 @@
           "detail": "App Store",
           "price": 160,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -2987,6 +3211,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 900
         }
       ]
@@ -3019,7 +3244,8 @@
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3040,6 +3266,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         }
       ]
@@ -3050,7 +3277,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/ef/33/8eef336b-1843-5b9e-d1b0-30363dd76287/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/23/19/99231970-5acd-9c0a-7b77-cd97be8deb66/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/",
       "background": "#F5F5F5",
       "named": false,
       "icon": null,
@@ -3061,6 +3288,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2500
         }
       ]
@@ -3081,7 +3309,8 @@
           "detail": "App Store",
           "price": 560,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3103,7 +3332,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/7f/10/1e7f1034-e988-8d82-f900-9f9035e21ab5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/7c/ad/db7cade8-4532-75c8-a756-94ea40e71bcb/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/",
       "background": "#03B2F5",
       "named": false,
       "icon": null,
@@ -3150,6 +3379,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2000
         },
         {
@@ -3158,6 +3388,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4000
         },
         {
@@ -3165,7 +3396,8 @@
           "detail": "App Store",
           "price": 1500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3185,7 +3417,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3205,14 +3438,16 @@
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         },
         {
           "name": "Plus",
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3257,6 +3492,7 @@
           "price": 85,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 849
         },
         {
@@ -3265,6 +3501,7 @@
           "price": 1199,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 11999
         },
         {
@@ -3273,6 +3510,7 @@
           "price": 1799,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 17999
         }
       ]
@@ -3294,6 +3532,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2300
         }
       ]
@@ -3315,6 +3554,7 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4000
         },
         {
@@ -3323,6 +3563,7 @@
           "price": 900,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 9000
         }
       ]
@@ -3333,7 +3574,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/33/dc/8d33dcc9-671f-6eaa-f87b-10bcf003ecc0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/7c/c0/af7cc04f-d771-e39e-4323-fc5965a72564/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
       "background": "#141417",
       "named": false,
       "icon": null,
@@ -3345,7 +3586,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/7e/22/307e227c-1407-96f1-3995-b7ef992c8a25/AppIcon-KPSS-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/85/af/bb85af91-7825-aa47-d259-658c041d5ea2/AppIcon-KPSS-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#163652",
       "named": true,
       "icon": null,
@@ -3356,6 +3597,7 @@
           "price": 180,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1300
         }
       ]
@@ -3366,7 +3608,7 @@
       "more": true,
       "logo": "M5.493 21.234c-1.112-1.451-1.109-4.263-.081-7.459l-4.557-2.63a1.683 1.683 0 01-.85-1.304 1.505 1.505 0 01.08-.622 13.18 13.18 0 011.037-2.255c3.476-6.02 10.916-8.23 16.619-4.938.46.266.82.67 1.081 1.184.785 1.545.685 4.096-.234 6.954l4.557 2.631c.339.196.596.492.736.832a1.53 1.53 0 01.034 1.093 13.146 13.146 0 01-1.037 2.255c-3.476 6.02-10.916 8.23-16.619 4.938a2.6 2.6 0 01-.766-.68zm11.096-6.615c-2.073 3.591-5.808 5.316-8.343 3.852-1.267-.731-1.994-2.122-2.145-3.778-.095-1.035.036-2.173.4-3.32.217-.684.517-1.37.902-2.039l.008-.014c2.073-3.59 5.808-5.315 8.343-3.852.633.366 1.13.895 1.49 1.54.986 1.772.922 4.415-.285 6.914-.111.23-.232.457-.362.683l-.008.014z",
       "color": "#04A6F0",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/ed/4d/80ed4dbc-79d2-28ad-5f2d-80a78eda3f54/AppIconKlingabroad-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/cb/66/27cb6686-2bd0-9849-72b8-9aa5e707727b/AppIconKlingabroad-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/",
       "background": "#000000",
       "named": false,
       "icon": null,
@@ -3376,14 +3618,16 @@
           "detail": "App Store",
           "price": 399,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 1320,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3404,6 +3648,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         }
       ]
@@ -3424,7 +3669,8 @@
           "detail": "App Store",
           "price": 500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3444,7 +3690,8 @@
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3464,7 +3711,8 @@
           "detail": "App Store",
           "price": 5,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3484,7 +3732,8 @@
           "detail": "App Store",
           "price": 40,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3494,7 +3743,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/0e/28/ad0e2814-156c-9266-db4b-068fbd029c4a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/bc/54/1bbc54a8-9850-9200-32ca-c926270a17e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
       "background": "#46BCD5",
       "named": false,
       "icon": null,
@@ -3504,7 +3753,8 @@
           "detail": "App Store",
           "price": 60,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "card",
@@ -3512,6 +3762,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         },
         {
@@ -3519,7 +3770,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "card EU 30",
@@ -3527,6 +3779,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -3547,7 +3800,8 @@
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3568,6 +3822,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 600
         }
       ]
@@ -3589,6 +3844,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 600
         }
       ]
@@ -3610,7 +3866,8 @@
           "price": 55,
           "currency": "TL",
           "previousPrice": null,
-          "yearly": 600
+          "checked": "2026-12-22",
+          "yearly": 330
         }
       ]
     },
@@ -3630,7 +3887,8 @@
           "detail": "App Store",
           "price": 7,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3651,6 +3909,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2500
         }
       ]
@@ -3672,6 +3931,7 @@
           "price": 27,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 275
         }
       ]
@@ -3693,6 +3953,7 @@
           "price": 129,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         }
       ]
@@ -3713,7 +3974,8 @@
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3733,7 +3995,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3743,7 +4006,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/74/11/22741174-a9d9-6b52-16f9-2bd959f92315/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/f1/27/6af127a4-f084-b5fc-2fe9-a67e6528d4e1/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/",
       "background": "#A73150",
       "named": false,
       "icon": null,
@@ -3754,6 +4017,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         }
       ]
@@ -3774,21 +4038,24 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Claude Max",
           "detail": "App Store",
           "price": 7000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Claude Ultra",
           "detail": "App Store",
           "price": 13000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3809,6 +4076,7 @@
           "price": 16,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 110
         }
       ]
@@ -3830,6 +4098,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 400
         }
       ]
@@ -3851,6 +4120,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 600
         }
       ]
@@ -3872,6 +4142,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         }
       ]
@@ -3892,7 +4163,8 @@
           "detail": "App Store",
           "price": 120,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3912,7 +4184,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3932,7 +4205,8 @@
           "detail": "App Store",
           "price": 43,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -3953,6 +4227,7 @@
           "price": 20,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 150
         },
         {
@@ -3961,6 +4236,7 @@
           "price": 20,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 150
         }
       ]
@@ -3982,6 +4258,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3500
         }
       ]
@@ -4003,6 +4280,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 719
         }
       ]
@@ -4024,6 +4302,7 @@
           "price": 8,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 80
         },
         {
@@ -4032,6 +4311,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         }
       ]
@@ -4052,7 +4332,8 @@
           "detail": "App Store",
           "price": 450,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4072,7 +4353,8 @@
           "detail": "App Store",
           "price": 410,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4092,7 +4374,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         }
       ]
     },
@@ -4112,7 +4395,8 @@
           "detail": "App Store",
           "price": 40,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4133,6 +4417,7 @@
           "price": 40,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 280
         },
         {
@@ -4141,6 +4426,7 @@
           "price": 56,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 400
         },
         {
@@ -4149,6 +4435,7 @@
           "price": 179,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1499
         }
       ]
@@ -4170,6 +4457,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         }
       ]
@@ -4191,6 +4479,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         }
       ]
@@ -4211,7 +4500,8 @@
           "detail": "App Store",
           "price": 220,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4232,6 +4522,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         }
       ]
@@ -4253,6 +4544,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-21",
           "yearly": 1500
         }
       ]
@@ -4273,7 +4565,8 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4293,7 +4586,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4313,7 +4607,8 @@
           "detail": "App Store",
           "price": 1500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4334,6 +4629,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         }
       ]
@@ -4354,14 +4650,16 @@
           "detail": "App Store",
           "price": 450,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "14.99",
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4381,7 +4679,8 @@
           "detail": "App Store",
           "price": 160,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "VPN",
@@ -4389,6 +4688,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2300
         }
       ]
@@ -4409,7 +4709,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "İşletme",
@@ -4417,6 +4718,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -4438,6 +4740,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1000
         }
       ]
@@ -4458,21 +4761,24 @@
           "detail": "App Store",
           "price": 170,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 230,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "TV+",
           "detail": "App Store",
           "price": 299,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4493,6 +4799,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4000
         },
         {
@@ -4501,6 +4808,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         }
       ]
@@ -4522,6 +4830,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1200
         }
       ]
@@ -4543,6 +4852,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         },
         {
@@ -4551,6 +4861,7 @@
           "price": 750,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 7500
         },
         {
@@ -4559,6 +4870,7 @@
           "price": 1200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 12000
         },
         {
@@ -4567,6 +4879,7 @@
           "price": 3000,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 30000
         }
       ]
@@ -4587,7 +4900,8 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4608,6 +4922,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1700
         }
       ]
@@ -4618,7 +4933,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/e8/ed/83e8ed02-1d4f-d2db-d16e-b647eb76dddd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/19/43/9a1943f1-ddc4-6b01-3b6c-697739a60322/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/",
       "background": "#B3CBED",
       "named": false,
       "icon": null,
@@ -4628,7 +4943,8 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4648,7 +4964,8 @@
           "detail": "App Store",
           "price": 30,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Plus",
@@ -4656,6 +4973,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         },
         {
@@ -4663,7 +4981,8 @@
           "detail": "App Store",
           "price": 300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4684,6 +5003,7 @@
           "price": 410,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4100
         }
       ]
@@ -4704,7 +5024,8 @@
           "detail": "App Store",
           "price": 36,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4725,6 +5046,7 @@
           "price": 40,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 300
         }
       ]
@@ -4746,6 +5068,7 @@
           "price": 90,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 700
         }
       ]
@@ -4766,7 +5089,8 @@
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4786,14 +5110,16 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "PRO",
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4814,6 +5140,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 200
         }
       ]
@@ -4834,7 +5161,8 @@
           "detail": "App Store",
           "price": 2500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4855,6 +5183,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 250
         }
       ]
@@ -4875,7 +5204,8 @@
           "detail": "App Store",
           "price": 150,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4895,7 +5225,8 @@
           "detail": "App Store",
           "price": 700,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -4905,7 +5236,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/6e/14/f66e14ed-c272-781a-2e2d-888c0f361dd7/imo-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/8f/02/a58f020d-78ca-7816-499e-919af96454c5/imo-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/",
       "background": "#FAFAFA",
       "named": true,
       "icon": null,
@@ -4916,6 +5247,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 500
         }
       ]
@@ -4937,6 +5269,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         },
         {
@@ -4945,6 +5278,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1600
         }
       ]
@@ -4965,7 +5299,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "İşletme",
@@ -4973,6 +5308,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -4993,7 +5329,8 @@
           "detail": "App Store",
           "price": 800,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5014,6 +5351,7 @@
           "price": 380,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1920
         }
       ]
@@ -5035,6 +5373,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         }
       ]
@@ -5055,21 +5394,24 @@
           "detail": "App Store",
           "price": 719,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Standard",
           "detail": "App Store",
           "price": 1720,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Advanced",
           "detail": "App Store",
           "price": 3750,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5089,7 +5431,8 @@
           "detail": "App Store",
           "price": 49,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Gold",
@@ -5097,6 +5440,7 @@
           "price": 99,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 990
         }
       ]
@@ -5118,6 +5462,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 580
         }
       ]
@@ -5139,6 +5484,7 @@
           "price": 73,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 400
         }
       ]
@@ -5159,7 +5505,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-21"
         }
       ]
     },
@@ -5169,7 +5516,7 @@
       "more": true,
       "logo": "M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815",
       "color": "#000000",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/8f/8b/258f8b9f-2bd1-2b72-bd8c-524680170ce1/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/ea/8d/a1ea8ddd-1564-935d-cef7-915e133ca536/AppIcon-Light-0-0-1x_U007epad-0-1-sRGB-85-220.png/",
       "background": "#F6F5F1",
       "named": false,
       "icon": null,
@@ -5180,6 +5527,7 @@
           "price": 1750,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 17500
         }
       ]
@@ -5201,6 +5549,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2000
         }
       ]
@@ -5222,6 +5571,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 600
         }
       ]
@@ -5242,7 +5592,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5252,7 +5603,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/6d/a4/1b6da483-41a4-cef7-a4ea-afa6317074a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/fe/36/fbfe361d-3501-8d6d-c6ab-de75e47018f8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
       "background": "#0062FF",
       "named": false,
       "icon": null,
@@ -5263,6 +5614,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2500
         }
       ]
@@ -5283,7 +5635,8 @@
           "detail": "App Store",
           "price": 49,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Premium",
@@ -5291,6 +5644,7 @@
           "price": 329,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3299
         },
         {
@@ -5299,6 +5653,7 @@
           "price": 110,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1110
         }
       ]
@@ -5319,7 +5674,8 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5329,7 +5685,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/db/2f/c0db2f2e-d1db-e96d-89f4-160ed35eacf0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/81/45/84814588-69e4-a442-73e9-73359cc03b71/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/",
       "background": "#131313",
       "named": false,
       "icon": null,
@@ -5340,6 +5696,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         }
       ]
@@ -5350,7 +5707,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/3f/28/403f2871-b825-774e-543f-14d03a83e47f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/78/ce/ed78cec8-9df3-0680-f97d-4c932cde209b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#000000",
       "named": false,
       "icon": null,
@@ -5361,6 +5718,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -5381,7 +5739,9 @@
           "detail": "App Store",
           "price": 800,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 6000
         },
         {
           "name": "Pollo Pro",
@@ -5389,6 +5749,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 10000
         },
         {
@@ -5396,7 +5757,8 @@
           "detail": "App Store",
           "price": 5000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5417,6 +5779,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4500
         },
         {
@@ -5424,7 +5787,8 @@
           "detail": "App Store",
           "price": 1500,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5444,7 +5808,8 @@
           "detail": "App Store",
           "price": 4000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5465,6 +5830,7 @@
           "price": 199,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1599
         }
       ]
@@ -5486,6 +5852,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 500
         }
       ]
@@ -5506,7 +5873,8 @@
           "detail": "App Store",
           "price": 600,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5527,6 +5895,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 7000
         }
       ]
@@ -5548,6 +5917,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1300
         }
       ]
@@ -5569,6 +5939,7 @@
           "price": 7,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 57
         }
       ]
@@ -5590,6 +5961,7 @@
           "price": 410,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4100
         }
       ]
@@ -5611,6 +5983,7 @@
           "price": 103,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 440
         }
       ]
@@ -5631,7 +6004,8 @@
           "detail": "App Store",
           "price": 200,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5652,6 +6026,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 800
         }
       ]
@@ -5672,7 +6047,8 @@
           "detail": "App Store",
           "price": 1300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5692,7 +6068,8 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5712,14 +6089,16 @@
           "detail": "App Store",
           "price": 8,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "250GB",
           "detail": "App Store",
           "price": 65,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5739,7 +6118,8 @@
           "detail": "App Store",
           "price": 749,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5759,7 +6139,8 @@
           "detail": "App Store",
           "price": 1000,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5780,6 +6161,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-21",
           "yearly": 1800
         }
       ]
@@ -5801,6 +6183,7 @@
           "price": 36,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 370
         }
       ]
@@ -5822,6 +6205,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2000
         }
       ]
@@ -5842,7 +6226,8 @@
           "detail": "App Store",
           "price": 103,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5852,7 +6237,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/6f/61/176f6182-1e70-27e4-031e-9819d8197d99/AppIcon-production-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/3d/7b/393d7b03-a55e-2f22-df63-5a79193c9431/AppIcon-production-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#8217FF",
       "named": false,
       "icon": null,
@@ -5863,6 +6248,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         },
         {
@@ -5871,6 +6257,7 @@
           "price": 720,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 6000
         }
       ]
@@ -5891,14 +6278,16 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Pro",
           "detail": "App Store",
           "price": 800,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -5908,7 +6297,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/c5/b0/4ec5b0da-aa65-9479-dbfd-6d2b60463800/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/36/1f/fa361f94-85fa-c6fd-6bff-ef44b993fd64/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/",
       "background": "#318BFC",
       "named": false,
       "icon": null,
@@ -5919,6 +6308,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2300
         }
       ]
@@ -5940,6 +6330,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 400
         }
       ]
@@ -5961,6 +6352,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2000
         },
         {
@@ -5969,6 +6361,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 13000
         },
         {
@@ -5977,6 +6370,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 6000
         },
         {
@@ -5985,6 +6379,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 6000
         }
       ]
@@ -6006,6 +6401,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1150
         }
       ]
@@ -6027,6 +6423,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 600
         },
         {
@@ -6035,6 +6432,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 600
         }
       ]
@@ -6056,6 +6454,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -6076,7 +6475,8 @@
           "detail": "App Store",
           "price": 1300,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6097,6 +6497,7 @@
           "price": 599,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5999
         }
       ]
@@ -6107,7 +6508,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/68/fa/6b68fa3c-a568-d4f1-034a-554a543828b1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/cd/17/1acd17cc-cd17-519e-fec9-910f25306655/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
       "background": "#0F2C4C",
       "named": false,
       "icon": null,
@@ -6117,7 +6518,8 @@
           "detail": "App Store",
           "price": 50,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6138,6 +6540,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         },
         {
@@ -6145,7 +6548,8 @@
           "detail": "App Store",
           "price": 750,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6166,6 +6570,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2500
         },
         {
@@ -6174,6 +6579,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4000
         }
       ]
@@ -6195,6 +6601,7 @@
           "price": 240,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2300
         }
       ]
@@ -6216,6 +6623,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 1500
         }
       ]
@@ -6237,6 +6645,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 5000
         }
       ]
@@ -6258,6 +6667,7 @@
           "price": 799,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4999
         }
       ]
@@ -6278,7 +6688,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6299,6 +6710,7 @@
           "price": 349,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         },
         {
@@ -6307,6 +6719,7 @@
           "price": 349,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3000
         }
       ]
@@ -6327,7 +6740,8 @@
           "detail": "App Store",
           "price": 450,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6348,6 +6762,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 2000
         }
       ]
@@ -6368,14 +6783,16 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 460,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6396,6 +6813,7 @@
           "price": 599,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 3850
         },
         {
@@ -6403,14 +6821,16 @@
           "detail": "App Store",
           "price": 1999,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Premium",
           "detail": "App Store",
           "price": 2999,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6430,7 +6850,8 @@
           "detail": "App Store",
           "price": 250,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "Pro Max",
@@ -6438,6 +6859,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 4000
         }
       ]
@@ -6458,14 +6880,16 @@
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         },
         {
           "name": "King",
           "detail": "App Store",
           "price": 400,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -6485,7 +6909,247 @@
           "detail": "App Store",
           "price": 100,
           "currency": "TL",
-          "previousPrice": null
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "name": "Posta eGazete",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/15/20/35152074-e20b-d370-3e43-6c67a716e781/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/",
+      "background": "#AC1007",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Aboneliği",
+          "detail": "App Store",
+          "price": 190,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 1290
+        }
+      ]
+    },
+    {
+      "name": "Panels",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/3c/97/a13c97a0-818e-f9ec-a2a3-c941dbe95dd1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/",
+      "background": "#2B2B2B",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "+",
+          "detail": "App Store",
+          "price": 70,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 700
+        }
+      ]
+    },
+    {
+      "name": "Openart AI Art",
+      "category": "Yazılım",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/43/d0/5243d0c6-3b4b-05a6-2454-7f4f55006e95/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/",
+      "background": "#000000",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 1500,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "name": "Earth Maps",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/8f/fc/508ffcbd-7c11-0867-38e2-c14d1e334934/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#010000",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 80,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 400
+        }
+      ]
+    },
+    {
+      "name": "Krivo",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/32/9c/75329cc4-61b3-89d0-e8cd-d338fbebaa76/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "background": "#F7EAEF",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 249,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "name": "Tercihio",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/7b/12/ad7b12b8-1288-e9e8-e985-dff4f2e887df/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "background": "#D1E8EC",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Pro",
+          "detail": "App Store",
+          "price": 399,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 1999
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Edge",
+      "category": "Yazılım",
+      "more": true,
+      "logo": "M21.86 17.86q.14 0 .25.12.1.13.1.25t-.11.33l-.32.46-.43.53-.44.5q-.21.25-.38.42l-.22.23q-.58.53-1.34 1.04-.76.51-1.6.91-.86.4-1.74.64t-1.67.24q-.9 0-1.69-.28-.8-.28-1.48-.78-.68-.5-1.22-1.17-.53-.66-.92-1.44-.38-.77-.58-1.6-.2-.83-.2-1.67 0-1 .32-1.96.33-.97.87-1.8.14.95.55 1.77.41.82 1.02 1.5.6.68 1.38 1.21.78.54 1.64.9.86.36 1.77.56.92.2 1.8.2 1.12 0 2.18-.24 1.06-.23 2.06-.72l.2-.1.2-.05zm-15.5-1.27q0 1.1.27 2.15.27 1.06.78 2.03.51.96 1.24 1.77.74.82 1.66 1.4-1.47-.2-2.8-.74-1.33-.55-2.48-1.37-1.15-.83-2.08-1.9-.92-1.07-1.58-2.33T.36 14.94Q0 13.54 0 12.06q0-.81.32-1.49.31-.68.83-1.23.53-.55 1.2-.96.66-.4 1.35-.66.74-.27 1.5-.39.78-.12 1.55-.12.7 0 1.42.1.72.12 1.4.35.68.23 1.32.57.63.35 1.16.83-.35 0-.7.07-.33.07-.65.23v-.02q-.63.28-1.2.74-.57.46-1.05 1.04-.48.58-.87 1.26-.38.67-.65 1.39-.27.71-.42 1.44-.15.72-.15 1.38zM11.96.06q1.7 0 3.33.39 1.63.38 3.07 1.15 1.43.77 2.62 1.93 1.18 1.16 1.98 2.7.49.94.76 1.96.28 1 .28 2.08 0 .89-.23 1.7-.24.8-.69 1.48-.45.68-1.1 1.22-.64.53-1.45.88-.54.24-1.11.36-.58.13-1.16.13-.42 0-.97-.03-.54-.03-1.1-.12-.55-.1-1.05-.28-.5-.19-.84-.5-.12-.09-.23-.24-.1-.16-.1-.33 0-.15.16-.35.16-.2.35-.5.2-.28.36-.68.16-.4.16-.95 0-1.06-.4-1.96-.4-.91-1.06-1.64-.66-.74-1.52-1.28-.86-.55-1.79-.89-.84-.3-1.72-.44-.87-.14-1.76-.14-1.55 0-3.06.45T.94 7.55q.71-1.74 1.81-3.13 1.1-1.38 2.52-2.35Q6.68 1.1 8.37.58q1.7-.52 3.58-.52Z",
+      "color": "#0078D7",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/f2/8b/52f28b24-6512-d71f-d1f2-28791b4d0cd6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/",
+      "background": "#FFFFFF",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 720,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 7200
+        }
+      ]
+    },
+    {
+      "name": "The Pedometer",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/8d/9d/e88d9ddf-f20c-6b8c-69c7-33ccba0c321f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#26A64F",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 50,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 250
+        }
+      ]
+    },
+    {
+      "name": "Haberler.com",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/0e/ab/150eab21-d366-db40-59c3-5dd275e4fc1b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#FF0514",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Pro",
+          "detail": "App Store",
+          "price": 70,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 699
+        }
+      ]
+    },
+    {
+      "name": "Tahta",
+      "category": "Yazılım",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/8e/6a/798e6aac-f025-a1e6-0549-a6afaa1fa07a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/",
+      "background": "#0F367D",
+      "named": true,
+      "icon": null,
+      "plans": [
+        {
+          "name": "premium",
+          "detail": "App Store",
+          "price": 300,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "name": "Reface",
+      "category": "Yazılım",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/b1/0a/cbb10a78-a4ef-d381-56c3-3eb6495159ee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "background": "#1E1E1E",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 78,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2026-12-22",
+          "yearly": 430
         }
       ]
     },
@@ -6506,15 +7170,16 @@
           "price": 36,
           "currency": "TL",
           "previousPrice": null,
+          "checked": "2026-12-22",
           "yearly": 145
         }
       ]
     }
   ],
   "rates": {
-    "date": "2026-12-21",
-    "USD": 51.44,
-    "EUR": 55,
+    "date": "2026-12-22",
+    "USD": 51.47,
+    "EUR": 55.06,
     "GBP": 65.85
   }
 }
