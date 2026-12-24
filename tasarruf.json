@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20",
+ "updatedAt": "2026-12-21",
  "includes": [
   {
    "app": "YouTube",
@@ -773,8 +773,8 @@
     "en": "Insight Timer"
    },
    "store": 337472899,
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/ce/e4/3ecee496-9887-282e-b43d-8c664588edd2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
-   "background": "#FFFFFF",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/ff/bc/7affbc22-cde0-8cf0-c20a-611dfa71a89d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+   "background": "#FDFCFB",
    "text": {
     "tr": "Binlerce meditasyon ücretsiz. Çoğu İngilizce.",
     "en": "Thousands of free meditations."
