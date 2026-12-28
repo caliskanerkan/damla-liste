@@ -239,6 +239,45 @@
    }
   },
   {
+   "id": "enpara-338167",
+   "owner": "enpara",
+   "name": "Enpara",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube"
+   ],
+   "percent": 50,
+   "cap": 150,
+   "cash": true,
+   "store": false,
+   "until": "2027-01-31",
+   "page": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
+   "text": {
+    "tr": "O ay Ayın Enparalısı olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Needs the Ayın Enparalısı status that month. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "enpara-ca8ff4",
+   "owner": "enpara",
+   "name": "Enpara",
+   "apps": [
+    "ChatGPT",
+    "Gemini"
+   ],
+   "percent": 50,
+   "cap": 250,
+   "cash": true,
+   "store": true,
+   "until": "2027-01-31",
+   "page": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
+   "text": {
+    "tr": "O ay Ayın Enparalısı olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Needs the Ayın Enparalısı status that month. It may have other terms, check its page."
+   }
+  },
+  {
    "id": "on-c492e7",
    "owner": "on",
    "name": "ON",
@@ -270,6 +309,36 @@
    }
   },
   {
+   "id": "hadi-df3703",
+   "owner": "hadi",
+   "name": "Hadi Black",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "tabii",
+    "TOD",
+    "ChatGPT",
+    "Gemini"
+   ],
+   "percent": 50,
+   "cap": 500,
+   "each": 50,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
+   "text": {
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Son ekstren en az 10.000 TL olmalı. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. Your last statement must be at least 10,000 TL. It may have other terms, check its page."
+   }
+  },
+  {
    "id": "cepteteb-cf53d2",
    "owner": "cepteteb",
    "name": "CEPTETEB",
@@ -293,7 +362,7 @@
    "cap": 300,
    "cash": false,
    "store": false,
-   "until": "2027-01-28",
+   "until": "2027-02-01",
    "open": true,
    "page": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
    "text": {
@@ -346,6 +415,51 @@
    }
   },
   {
+   "id": "papara-f0e1a9",
+   "owner": "papara",
+   "name": "Papara",
+   "apps": [
+    "Netflix",
+    "Spotify",
+    "YouTube",
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "tabii",
+    "TOD",
+    "Amazon"
+   ],
+   "percent": 50,
+   "cap": 150,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.papara.com/cashback/platform-cashback",
+   "text": {
+    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
+   }
+  },
+  {
+   "id": "papara-0f23b9",
+   "owner": "papara",
+   "name": "Papara",
+   "apps": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "percent": 25,
+   "cap": 250,
+   "cash": true,
+   "store": false,
+   "until": "2026-12-31",
+   "page": "https://www.papara.com/cashback/yapay-zeka-cashback",
+   "text": {
+    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
+   }
+  },
+  {
    "id": "paycell-9bec9e",
    "owner": "paycell",
    "name": "Paycell",
@@ -394,120 +508,6 @@
    "text": {
     "tr": "Başka şartı olabilir, sayfasına bak.",
     "en": "It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "enpara-338167",
-   "owner": "enpara",
-   "name": "Enpara",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube"
-   ],
-   "percent": 50,
-   "cap": 150,
-   "cash": true,
-   "store": false,
-   "until": "2027-01-31",
-   "page": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
-   "text": {
-    "tr": "O ay Ayın Enparalısı olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Needs the Ayın Enparalısı status that month. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "enpara-ca8ff4",
-   "owner": "enpara",
-   "name": "Enpara",
-   "apps": [
-    "ChatGPT",
-    "Gemini"
-   ],
-   "percent": 50,
-   "cap": 250,
-   "cash": true,
-   "store": true,
-   "until": "2027-01-31",
-   "page": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
-   "text": {
-    "tr": "O ay Ayın Enparalısı olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Needs the Ayın Enparalısı status that month. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "hadi-df3703",
-   "owner": "hadi",
-   "name": "Hadi Black",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "MUBI",
-    "GAİN",
-    "tabii",
-    "TOD",
-    "ChatGPT",
-    "Gemini"
-   ],
-   "percent": 50,
-   "cap": 500,
-   "each": 50,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Son ekstren en az 10.000 TL olmalı. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. Your last statement must be at least 10,000 TL. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "papara-f0e1a9",
-   "owner": "papara",
-   "name": "Papara",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "tabii",
-    "TOD",
-    "Amazon"
-   ],
-   "percent": 50,
-   "cap": 150,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.papara.com/cashback/platform-cashback",
-   "text": {
-    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "papara-0f23b9",
-   "owner": "papara",
-   "name": "Papara",
-   "apps": [
-    "ChatGPT",
-    "Claude"
-   ],
-   "percent": 25,
-   "cap": 250,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.papara.com/cashback/yapay-zeka-cashback",
-   "text": {
-    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
    }
   },
   {
