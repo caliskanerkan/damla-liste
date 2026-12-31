@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-31",
  "owned": [
   {
    "id": "vakifbank",
@@ -362,7 +362,7 @@
    "cap": 300,
    "cash": false,
    "store": false,
-   "until": "2027-02-01",
+   "until": "2027-02-04",
    "open": true,
    "page": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
    "text": {
@@ -383,7 +383,7 @@
    "cash": true,
    "store": false,
    "until": "2026-12-31",
-   "page": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade/",
+   "page": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade",
    "text": {
     "tr": "Başka şartı olabilir, sayfasına bak.",
     "en": "It may have other terms, check its page."
@@ -503,7 +503,7 @@
    "total": 200,
    "cash": true,
    "store": false,
-   "until": "2026-12-31",
+   "until": "2027-01-31",
    "page": "https://tkpay.com/tr/campaign/dijital-platformlarda-nakit-iade",
    "text": {
     "tr": "Başka şartı olabilir, sayfasına bak.",
@@ -635,7 +635,7 @@
    },
    "cash": true,
    "store": false,
-   "until": "2026-12-31",
+   "until": "2027-01-31",
    "page": "https://www.uption.com.tr/kampanyalar",
    "text": {
     "tr": "Son 90 günde yurt dışı transferin ya da 30.000 TL havalen olmalı. Başka şartı olabilir, sayfasına bak.",
