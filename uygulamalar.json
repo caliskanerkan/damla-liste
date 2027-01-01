@@ -1,6 +1,6 @@
 {
   "country": "TR",
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "services": [
     {
       "name": "Netflix",
@@ -18,7 +18,7 @@
           "price": 260,
           "currency": "TL",
           "previousPrice": 190,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Standart",
@@ -26,7 +26,7 @@
           "price": 390,
           "currency": "TL",
           "previousPrice": 290,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Özel",
@@ -34,7 +34,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": 380,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -54,7 +54,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Bireysel",
@@ -62,7 +62,7 @@
           "price": 160,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile",
@@ -70,7 +70,7 @@
           "price": 320,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Lite web",
@@ -78,7 +78,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Bireysel web",
@@ -86,7 +86,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile web",
@@ -94,7 +94,7 @@
           "price": 240,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Öğrenci web",
@@ -102,7 +102,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -122,7 +122,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": 55,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Bireysel",
@@ -130,7 +130,7 @@
           "price": 115,
           "currency": "TL",
           "previousPrice": 99,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Duo",
@@ -138,7 +138,7 @@
           "price": 159,
           "currency": "TL",
           "previousPrice": 135,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile",
@@ -146,7 +146,7 @@
           "price": 199,
           "currency": "TL",
           "previousPrice": 165,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -165,7 +165,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": 40,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "200 GB",
@@ -173,7 +173,7 @@
           "price": 170,
           "currency": "TL",
           "previousPrice": 130,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "2 TB",
@@ -181,7 +181,7 @@
           "price": 550,
           "currency": "TL",
           "previousPrice": 400,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -201,7 +201,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Plus",
@@ -209,7 +209,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 10000
         },
         {
@@ -218,7 +218,7 @@
           "price": 5300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -238,7 +238,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro web",
@@ -246,7 +246,7 @@
           "price": 20,
           "currency": "USD",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Max",
@@ -254,7 +254,7 @@
           "price": 7000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Ultra",
@@ -262,7 +262,7 @@
           "price": 13000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -282,7 +282,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": 70,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -302,7 +302,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Reklamsız",
@@ -310,7 +310,7 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4499
         }
       ]
@@ -331,7 +331,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Standart",
@@ -339,7 +339,7 @@
           "price": 260,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2600
         },
         {
@@ -348,7 +348,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3550
         }
       ]
@@ -369,7 +369,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Bireysel",
@@ -377,7 +377,7 @@
           "price": 90,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile",
@@ -385,7 +385,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -405,7 +405,7 @@
           "price": 85,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 840
         },
         {
@@ -414,7 +414,7 @@
           "price": 130,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -434,7 +434,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         },
         {
@@ -443,7 +443,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Ultra",
@@ -451,7 +451,7 @@
           "price": 5000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Plus web",
@@ -459,7 +459,7 @@
           "price": 360,
           "currency": "TL",
           "previousPrice": 200,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro web",
@@ -467,7 +467,7 @@
           "price": 870,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Ultra web",
@@ -475,7 +475,7 @@
           "price": 4750,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -495,7 +495,7 @@
           "price": 275,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Reklamsız",
@@ -503,7 +503,7 @@
           "price": 388,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Spor",
@@ -511,7 +511,7 @@
           "price": 486,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -531,7 +531,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Extra",
@@ -539,7 +539,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Deluxe",
@@ -547,7 +547,7 @@
           "price": 710,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -567,7 +567,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 780
         },
         {
@@ -576,7 +576,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1980
         },
         {
@@ -585,7 +585,7 @@
           "price": 2150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -605,7 +605,7 @@
           "price": 190,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1360
         }
       ]
@@ -626,7 +626,7 @@
           "price": 240,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1920
         },
         {
@@ -635,7 +635,7 @@
           "price": 340,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3400
         }
       ]
@@ -656,7 +656,7 @@
           "price": 56,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Bireysel",
@@ -664,7 +664,7 @@
           "price": 330,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3300
         },
         {
@@ -673,7 +673,7 @@
           "price": 410,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4100
         },
         {
@@ -682,7 +682,7 @@
           "price": 720,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 7200
         }
       ]
@@ -703,7 +703,7 @@
           "price": 170,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1210
         }
       ]
@@ -724,7 +724,7 @@
           "price": 129,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Spor",
@@ -732,7 +732,7 @@
           "price": 399,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Süper Lig",
@@ -740,7 +740,7 @@
           "price": 1599,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -760,7 +760,7 @@
           "price": 269,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium",
@@ -768,7 +768,7 @@
           "price": 409,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "PC",
@@ -776,7 +776,7 @@
           "price": 419,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Ultimate",
@@ -784,7 +784,7 @@
           "price": 529,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -815,7 +815,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1200
         },
         {
@@ -824,7 +824,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -844,7 +844,7 @@
           "price": 48,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile",
@@ -852,7 +852,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -872,7 +872,7 @@
           "price": 249,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -892,7 +892,7 @@
           "price": 299,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -912,7 +912,7 @@
           "price": 110,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 660
         },
         {
@@ -921,7 +921,7 @@
           "price": 220,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1800
         }
       ]
@@ -942,7 +942,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 10000
         },
         {
@@ -951,7 +951,7 @@
           "price": 10000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -971,7 +971,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "SuperGrok",
@@ -979,7 +979,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 13000
         },
         {
@@ -988,7 +988,7 @@
           "price": 13000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1008,7 +1008,7 @@
           "price": 130,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         }
       ]
@@ -1029,7 +1029,7 @@
           "price": 299,
           "currency": "TL",
           "previousPrice": 229,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2599
         }
       ]
@@ -1049,7 +1049,7 @@
           "price": 98,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 950
         },
         {
@@ -1058,7 +1058,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1200
         },
         {
@@ -1067,7 +1067,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -1088,7 +1088,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         },
         {
@@ -1097,7 +1097,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 13000
         }
       ]
@@ -1129,7 +1129,7 @@
           "price": 70,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1149,7 +1149,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1169,7 +1169,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         },
         {
@@ -1178,7 +1178,7 @@
           "price": 135,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1198,7 +1198,7 @@
           "price": 330,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile",
@@ -1206,7 +1206,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1226,7 +1226,7 @@
           "price": 75,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile",
@@ -1234,7 +1234,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium web",
@@ -1242,7 +1242,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Duo web",
@@ -1250,7 +1250,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile web",
@@ -1258,7 +1258,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1278,7 +1278,7 @@
           "price": 70,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Mega Fan",
@@ -1286,7 +1286,7 @@
           "price": 90,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 749
         }
       ]
@@ -1306,7 +1306,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro+",
@@ -1314,7 +1314,7 @@
           "price": 1800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Max",
@@ -1322,7 +1322,7 @@
           "price": 4000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1342,7 +1342,7 @@
           "price": 99,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1362,7 +1362,7 @@
           "price": 399,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1382,7 +1382,7 @@
           "price": 70,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1402,7 +1402,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1422,7 +1422,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 549
         },
         {
@@ -1431,7 +1431,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1463,7 +1463,7 @@
           "price": 779,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 7800
         }
       ]
@@ -1484,7 +1484,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Aile",
@@ -1492,7 +1492,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1512,7 +1512,7 @@
           "price": 390,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1533,7 +1533,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1554,7 +1554,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1575,7 +1575,7 @@
           "price": 359,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1600
         }
       ]
@@ -1621,7 +1621,7 @@
           "price": 380,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3199
         },
         {
@@ -1630,7 +1630,7 @@
           "price": 490,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1651,7 +1651,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         },
         {
@@ -1660,7 +1660,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1681,7 +1681,7 @@
           "price": 379,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1726,7 +1726,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1795,7 +1795,7 @@
           "price": 67,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 300
         }
       ]
@@ -1817,7 +1817,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         },
         {
@@ -1826,7 +1826,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 15000
         }
       ]
@@ -1848,7 +1848,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         }
       ]
@@ -1870,7 +1870,7 @@
           "price": 88,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         },
         {
@@ -1879,7 +1879,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         }
       ]
@@ -1901,7 +1901,7 @@
           "price": 73,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 440
         }
       ]
@@ -1923,7 +1923,7 @@
           "price": 18,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Go+",
@@ -1931,7 +1931,7 @@
           "price": 39,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -1952,7 +1952,7 @@
           "price": 110,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 950
         },
         {
@@ -1961,7 +1961,7 @@
           "price": 285,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2350
         },
         {
@@ -1970,7 +1970,7 @@
           "price": 449,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3799
         }
       ]
@@ -1992,7 +1992,7 @@
           "price": 520,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -2021,7 +2021,7 @@
           "price": 179,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 849
         },
         {
@@ -2030,7 +2030,7 @@
           "price": 279,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1199
         }
       ]
@@ -2052,7 +2052,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 590
         },
         {
@@ -2061,7 +2061,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1480
         }
       ]
@@ -2082,7 +2082,7 @@
           "price": 220,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -2160,7 +2160,7 @@
           "price": 1110,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 11000
         },
         {
@@ -2169,7 +2169,7 @@
           "price": 2250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium",
@@ -2177,7 +2177,7 @@
           "price": 4450,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 44000
         }
       ]
@@ -2211,7 +2211,7 @@
           "price": 220,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -2232,7 +2232,7 @@
           "price": 499,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2499
         }
       ]
@@ -2254,7 +2254,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 850
         },
         {
@@ -2263,7 +2263,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 750
         }
       ]
@@ -2357,7 +2357,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-30",
+          "checked": "2027-01-01",
           "yearly": 4000
         }
       ]
@@ -2379,7 +2379,7 @@
           "price": 135,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 829
         }
       ]
@@ -2401,7 +2401,7 @@
           "price": 360,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3500
         }
       ]
@@ -2423,7 +2423,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1999
         }
       ]
@@ -2445,7 +2445,7 @@
           "price": 130,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1200
         }
       ]
@@ -2491,7 +2491,7 @@
           "price": 349,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1470
         }
       ]
@@ -2513,7 +2513,7 @@
           "price": 190,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -2534,7 +2534,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -2567,7 +2567,7 @@
           "price": 440,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1870
         }
       ]
@@ -2601,7 +2601,7 @@
           "price": 1200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 10000
         }
       ]
@@ -2623,7 +2623,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2500
         },
         {
@@ -2632,7 +2632,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 8000
         },
         {
@@ -2641,7 +2641,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 10000
         }
       ]
@@ -2663,7 +2663,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3500
         }
       ]
@@ -2685,7 +2685,7 @@
           "price": 310,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         }
       ]
@@ -2753,7 +2753,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         },
         {
@@ -2762,7 +2762,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         },
         {
@@ -2771,7 +2771,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 15000
         }
       ]
@@ -2793,7 +2793,7 @@
           "price": 285,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium",
@@ -2801,7 +2801,7 @@
           "price": 359,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -2822,7 +2822,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         }
       ]
@@ -2844,7 +2844,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "All Access",
@@ -2852,7 +2852,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -2873,7 +2873,7 @@
           "price": 245,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2450
         },
         {
@@ -2882,7 +2882,7 @@
           "price": 1560,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 14499
         }
       ]
@@ -2904,7 +2904,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2500
         },
         {
@@ -2913,7 +2913,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 8000
         }
       ]
@@ -2935,7 +2935,7 @@
           "price": 49,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 440
         }
       ]
@@ -2957,7 +2957,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro I",
@@ -2965,7 +2965,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         },
         {
@@ -2974,7 +2974,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 10000
         },
         {
@@ -2983,7 +2983,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 15000
         }
       ]
@@ -3006,7 +3006,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/5a/3b/175a3bf1-229c-0a32-999f-2526872bbd19/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/2b/0a/f32b0a3f-e385-133f-ce47-96ee87053c86/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/",
       "background": "#0066FF",
       "named": false,
       "icon": null,
@@ -3038,7 +3038,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2950
         }
       ]
@@ -3060,7 +3060,7 @@
           "price": 30,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 160
         }
       ]
@@ -3082,7 +3082,7 @@
           "price": 25,
           "currency": "USD",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Business",
@@ -3090,7 +3090,7 @@
           "price": 50,
           "currency": "USD",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3111,7 +3111,7 @@
           "price": 20,
           "currency": "USD",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro",
@@ -3119,7 +3119,7 @@
           "price": 100,
           "currency": "USD",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3140,7 +3140,7 @@
           "price": 9,
           "currency": "USD",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Business+",
@@ -3148,7 +3148,7 @@
           "price": 18,
           "currency": "USD",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3169,7 +3169,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         },
         {
@@ -3178,7 +3178,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         }
       ]
@@ -3212,7 +3212,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         }
       ]
@@ -3234,7 +3234,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -3256,7 +3256,7 @@
           "price": 160,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3277,7 +3277,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 900
         }
       ]
@@ -3300,7 +3300,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/4f/79/374f79f2-33d0-5133-af8b-c03aa481bbd2/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/3b/e4/1c3be487-dd65-3974-7bb2-8fbc8b6ce010/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/",
       "background": "#EF2953",
       "named": false,
       "icon": null,
@@ -3311,7 +3311,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3332,7 +3332,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         }
       ]
@@ -3354,7 +3354,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2500
         }
       ]
@@ -3376,7 +3376,7 @@
           "price": 560,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3445,7 +3445,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         },
         {
@@ -3454,7 +3454,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4000
         },
         {
@@ -3463,7 +3463,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 15000
         }
       ]
@@ -3485,7 +3485,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3506,7 +3506,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Plus",
@@ -3514,7 +3514,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3559,7 +3559,7 @@
           "price": 85,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 849
         },
         {
@@ -3568,7 +3568,7 @@
           "price": 1199,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 11999
         },
         {
@@ -3577,7 +3577,7 @@
           "price": 1799,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 17999
         }
       ]
@@ -3599,7 +3599,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2300
         }
       ]
@@ -3621,7 +3621,7 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4000
         },
         {
@@ -3630,7 +3630,7 @@
           "price": 900,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 9000
         }
       ]
@@ -3664,7 +3664,7 @@
           "price": 180,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1300
         }
       ]
@@ -3686,7 +3686,7 @@
           "price": 399,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro",
@@ -3694,7 +3694,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": 1320,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3715,7 +3715,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -3737,7 +3737,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3758,7 +3758,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3779,7 +3779,7 @@
           "price": 5,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3821,7 +3821,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "card",
@@ -3829,7 +3829,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         },
         {
@@ -3838,7 +3838,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "card EU 30",
@@ -3846,7 +3846,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -3868,7 +3868,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3889,7 +3889,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 600
         }
       ]
@@ -3911,7 +3911,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 600
         }
       ]
@@ -3933,8 +3933,8 @@
           "price": 55,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
-          "yearly": 600
+          "checked": "2027-01-01",
+          "yearly": 400
         }
       ]
     },
@@ -3955,7 +3955,7 @@
           "price": 7,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -3976,7 +3976,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2500
         }
       ]
@@ -3998,7 +3998,7 @@
           "price": 27,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 275
         }
       ]
@@ -4020,7 +4020,7 @@
           "price": 129,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -4042,7 +4042,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4063,7 +4063,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4084,7 +4084,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         }
       ]
@@ -4106,7 +4106,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Claude Max",
@@ -4114,7 +4114,7 @@
           "price": 7000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Claude Ultra",
@@ -4122,7 +4122,7 @@
           "price": 13000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4143,7 +4143,7 @@
           "price": 16,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 110
         }
       ]
@@ -4165,7 +4165,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 400
         }
       ]
@@ -4187,7 +4187,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 600
         }
       ]
@@ -4209,7 +4209,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -4231,7 +4231,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4252,7 +4252,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4273,7 +4273,7 @@
           "price": 43,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4294,7 +4294,7 @@
           "price": 20,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 150
         },
         {
@@ -4303,7 +4303,7 @@
           "price": 20,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 150
         }
       ]
@@ -4325,7 +4325,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3500
         }
       ]
@@ -4336,7 +4336,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/25/f5/2325f576-05d6-2a0a-e330-a3e765b90f75/AppIcon-0-0-1x_U007epad-0-11-0-85-220.jpeg/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/c9/d4/2dc9d44f-a4f5-c541-05b7-cfd1a1c8332a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.jpeg/",
       "background": "#D1D3E8",
       "named": false,
       "icon": null,
@@ -4347,7 +4347,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 719
         }
       ]
@@ -4369,7 +4369,7 @@
           "price": 8,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 80
         },
         {
@@ -4378,7 +4378,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         }
       ]
@@ -4400,7 +4400,7 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4421,7 +4421,7 @@
           "price": 410,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4463,7 +4463,7 @@
           "price": 40,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4484,7 +4484,7 @@
           "price": 40,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 280
         },
         {
@@ -4493,7 +4493,7 @@
           "price": 56,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 400
         },
         {
@@ -4502,7 +4502,7 @@
           "price": 179,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1499
         }
       ]
@@ -4524,7 +4524,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         }
       ]
@@ -4546,7 +4546,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         }
       ]
@@ -4568,7 +4568,7 @@
           "price": 220,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4589,7 +4589,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -4633,7 +4633,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4654,7 +4654,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4675,7 +4675,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4696,7 +4696,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -4718,7 +4718,7 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "14.99",
@@ -4726,7 +4726,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4747,7 +4747,7 @@
           "price": 160,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "VPN",
@@ -4755,7 +4755,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2300
         }
       ]
@@ -4777,7 +4777,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": 500,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "İşletme",
@@ -4785,7 +4785,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -4807,7 +4807,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -4829,7 +4829,7 @@
           "price": 170,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium",
@@ -4837,7 +4837,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "TV+",
@@ -4845,7 +4845,7 @@
           "price": 299,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4866,7 +4866,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4000
         },
         {
@@ -4875,7 +4875,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         }
       ]
@@ -4897,7 +4897,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1200
         }
       ]
@@ -4919,7 +4919,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         },
         {
@@ -4928,7 +4928,7 @@
           "price": 750,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 7500
         },
         {
@@ -4937,7 +4937,7 @@
           "price": 1200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 12000
         },
         {
@@ -4946,7 +4946,7 @@
           "price": 3000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 30000
         }
       ]
@@ -4968,7 +4968,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -4989,7 +4989,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1700
         }
       ]
@@ -5011,7 +5011,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         }
       ]
@@ -5033,7 +5033,7 @@
           "price": 30,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Plus",
@@ -5041,7 +5041,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         },
         {
@@ -5050,7 +5050,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5071,7 +5071,7 @@
           "price": 410,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4100
         }
       ]
@@ -5114,7 +5114,7 @@
           "price": 40,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 300
         }
       ]
@@ -5136,7 +5136,7 @@
           "price": 90,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 700
         }
       ]
@@ -5158,7 +5158,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5179,7 +5179,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "PRO",
@@ -5187,7 +5187,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5197,7 +5197,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/12/d3/f312d37a-fbdc-f1d4-f1e0-da39dc318eb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/ac/e4/d3ace450-c1d2-ec18-73e0-31a0e56bffb9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#040505",
       "named": false,
       "icon": null,
@@ -5208,7 +5208,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 200
         }
       ]
@@ -5230,7 +5230,7 @@
           "price": 2500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5251,7 +5251,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 250
         }
       ]
@@ -5273,7 +5273,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5294,7 +5294,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5315,7 +5315,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 500
         }
       ]
@@ -5337,7 +5337,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         },
         {
@@ -5346,7 +5346,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1600
         }
       ]
@@ -5368,7 +5368,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "İşletme",
@@ -5376,7 +5376,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -5398,7 +5398,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5419,7 +5419,7 @@
           "price": 380,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1920
         }
       ]
@@ -5441,7 +5441,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         }
       ]
@@ -5463,7 +5463,7 @@
           "price": 719,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Standard",
@@ -5471,7 +5471,7 @@
           "price": 1720,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Advanced",
@@ -5479,7 +5479,7 @@
           "price": 3750,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5500,7 +5500,7 @@
           "price": 49,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Gold",
@@ -5508,7 +5508,7 @@
           "price": 99,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 990
         }
       ]
@@ -5530,7 +5530,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 580
         }
       ]
@@ -5552,7 +5552,7 @@
           "price": 73,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 400
         }
       ]
@@ -5574,7 +5574,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5595,7 +5595,7 @@
           "price": 1750,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 17500
         }
       ]
@@ -5617,7 +5617,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         }
       ]
@@ -5639,7 +5639,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 600
         }
       ]
@@ -5661,7 +5661,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5682,7 +5682,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2500
         }
       ]
@@ -5704,7 +5704,7 @@
           "price": 49,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium",
@@ -5712,7 +5712,7 @@
           "price": 329,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3299
         },
         {
@@ -5721,7 +5721,7 @@
           "price": 110,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1110
         }
       ]
@@ -5743,7 +5743,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5764,7 +5764,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         }
       ]
@@ -5786,7 +5786,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -5808,7 +5808,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 6000
         },
         {
@@ -5817,7 +5817,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 10000
         },
         {
@@ -5826,7 +5826,7 @@
           "price": 5000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5847,7 +5847,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4500
         },
         {
@@ -5856,7 +5856,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5877,7 +5877,7 @@
           "price": 4000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5898,7 +5898,7 @@
           "price": 199,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1599
         }
       ]
@@ -5920,7 +5920,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 500
         }
       ]
@@ -5942,7 +5942,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -5963,7 +5963,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 7000
         }
       ]
@@ -5985,7 +5985,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1700
         }
       ]
@@ -6007,7 +6007,7 @@
           "price": 7,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 57
         }
       ]
@@ -6029,7 +6029,7 @@
           "price": 410,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4100
         }
       ]
@@ -6051,7 +6051,7 @@
           "price": 103,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 440
         }
       ]
@@ -6073,7 +6073,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6083,7 +6083,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/a9/de/6aa9debc-4685-f6ef-89df-7f8cd52b21d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/96/98/a89698f8-4550-7d4c-b9a0-c968f86bff46/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
       "background": "#17171A",
       "named": false,
       "icon": null,
@@ -6094,7 +6094,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         }
       ]
@@ -6116,7 +6116,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6137,7 +6137,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6158,7 +6158,7 @@
           "price": 8,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "250GB",
@@ -6166,7 +6166,7 @@
           "price": 65,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6187,7 +6187,7 @@
           "price": 749,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6208,7 +6208,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6251,7 +6251,7 @@
           "price": 36,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 370
         }
       ]
@@ -6273,7 +6273,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         }
       ]
@@ -6295,7 +6295,7 @@
           "price": 103,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6316,7 +6316,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         },
         {
@@ -6325,7 +6325,7 @@
           "price": 720,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 6000
         }
       ]
@@ -6347,7 +6347,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro",
@@ -6355,7 +6355,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6376,7 +6376,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2300
         }
       ]
@@ -6398,7 +6398,7 @@
           "price": 60,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 400
         }
       ]
@@ -6420,7 +6420,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         },
         {
@@ -6429,7 +6429,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 13000
         },
         {
@@ -6438,7 +6438,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 6000
         },
         {
@@ -6447,7 +6447,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 6000
         }
       ]
@@ -6469,7 +6469,7 @@
           "price": 200,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1150
         }
       ]
@@ -6491,7 +6491,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 600
         },
         {
@@ -6500,7 +6500,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 600
         }
       ]
@@ -6522,7 +6522,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -6544,7 +6544,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6565,7 +6565,7 @@
           "price": 599,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5999
         }
       ]
@@ -6587,7 +6587,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6608,7 +6608,7 @@
           "price": 350,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         },
         {
@@ -6638,7 +6638,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2500
         },
         {
@@ -6647,7 +6647,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4000
         }
       ]
@@ -6669,7 +6669,7 @@
           "price": 390,
           "currency": "TL",
           "previousPrice": 240,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1970
         }
       ]
@@ -6691,7 +6691,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         }
       ]
@@ -6713,7 +6713,7 @@
           "price": 700,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 5000
         }
       ]
@@ -6735,7 +6735,7 @@
           "price": 799,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4999
         }
       ]
@@ -6757,7 +6757,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6778,7 +6778,7 @@
           "price": 349,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         },
         {
@@ -6787,7 +6787,7 @@
           "price": 349,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -6809,7 +6809,7 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6830,7 +6830,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         }
       ]
@@ -6852,7 +6852,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium",
@@ -6860,7 +6860,7 @@
           "price": 460,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6881,7 +6881,7 @@
           "price": 599,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3850
         },
         {
@@ -6890,7 +6890,7 @@
           "price": 1999,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Premium",
@@ -6898,7 +6898,7 @@
           "price": 2999,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6919,7 +6919,7 @@
           "price": 250,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "Pro Max",
@@ -6927,7 +6927,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 4000
         }
       ]
@@ -6949,7 +6949,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "King",
@@ -6957,7 +6957,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6978,7 +6978,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -6999,7 +6999,7 @@
           "price": 190,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1290
         }
       ]
@@ -7021,7 +7021,7 @@
           "price": 70,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 700
         }
       ]
@@ -7043,7 +7043,7 @@
           "price": 1500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7064,7 +7064,7 @@
           "price": 80,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 400
         }
       ]
@@ -7086,7 +7086,7 @@
           "price": 249,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7107,7 +7107,7 @@
           "price": 499,
           "currency": "TL",
           "previousPrice": 399,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1999
         }
       ]
@@ -7129,7 +7129,7 @@
           "price": 720,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 7200
         }
       ]
@@ -7151,7 +7151,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 250
         }
       ]
@@ -7173,7 +7173,7 @@
           "price": 70,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 699
         }
       ]
@@ -7195,7 +7195,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7216,7 +7216,7 @@
           "price": 78,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 430
         }
       ]
@@ -7238,7 +7238,7 @@
           "price": 149,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1199
         }
       ]
@@ -7260,7 +7260,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7281,7 +7281,7 @@
           "price": 100,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
         }
       ]
@@ -7303,7 +7303,7 @@
           "price": 230,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2300
         }
       ]
@@ -7325,7 +7325,7 @@
           "price": 30,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 250
         }
       ]
@@ -7347,7 +7347,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1000
         }
       ]
@@ -7369,7 +7369,7 @@
           "price": 1200,
           "currency": "TL",
           "previousPrice": 799,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         {
           "name": "İşletme",
@@ -7377,7 +7377,7 @@
           "price": 2250,
           "currency": "TL",
           "previousPrice": 1500,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 15000
         }
       ]
@@ -7399,7 +7399,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7420,7 +7420,7 @@
           "price": 800,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7441,7 +7441,7 @@
           "price": 220,
           "currency": "TL",
           "previousPrice": 140,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1899
         }
       ]
@@ -7463,7 +7463,7 @@
           "price": 199,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         },
         {
@@ -7472,7 +7472,7 @@
           "price": 199,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1500
         },
         {
@@ -7481,7 +7481,7 @@
           "price": 330,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2499
         }
       ]
@@ -7503,7 +7503,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2500
         }
       ]
@@ -7525,7 +7525,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 300
         }
       ]
@@ -7547,7 +7547,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         },
         {
@@ -7556,7 +7556,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         }
       ]
@@ -7578,7 +7578,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7588,7 +7588,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/b6/02/58b60289-cf28-f429-5436-f9db39773faf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d5/a2/0ad5a2d4-c79e-ec43-9fc7-ce039cd82c90/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#FFFFFF",
       "named": false,
       "icon": null,
@@ -7599,7 +7599,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7620,7 +7620,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2400
         }
       ]
@@ -7642,7 +7642,7 @@
           "price": 1000,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7663,7 +7663,7 @@
           "price": 400,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7684,7 +7684,7 @@
           "price": 1300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 15000
         }
       ]
@@ -7706,7 +7706,7 @@
           "price": 99,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 990
         },
         {
@@ -7715,7 +7715,7 @@
           "price": 249,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2499
         }
       ]
@@ -7737,7 +7737,7 @@
           "price": 300,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -7759,7 +7759,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2000
         }
       ]
@@ -7781,7 +7781,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 400
         }
       ]
@@ -7792,7 +7792,7 @@
       "more": true,
       "logo": null,
       "color": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/5f/2b/5d5f2bf5-644d-b836-210a-e00e51b33dc7/haritan-0-0-1x_U007epad-0-1-0-85-220.png/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/b4/4e/cdb44e4f-ece7-711c-9946-a01c404aeaef/haritan-0-0-1x_U007epad-0-1-0-85-220.png/",
       "background": "#6C4CB4",
       "named": false,
       "icon": null,
@@ -7803,7 +7803,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": 500,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 3000
         }
       ]
@@ -7825,7 +7825,7 @@
           "price": 240,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1200
         }
       ]
@@ -7847,7 +7847,7 @@
           "price": 125,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7868,7 +7868,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7889,7 +7889,7 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 1300
         }
       ]
@@ -7911,7 +7911,7 @@
           "price": 50,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 250
         }
       ]
@@ -7933,7 +7933,7 @@
           "price": 120,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7954,7 +7954,7 @@
           "price": 499,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7975,7 +7975,7 @@
           "price": 500,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -7996,7 +7996,7 @@
           "price": 600,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -8017,7 +8017,7 @@
           "price": 450,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 2300
         }
       ]
@@ -8039,8 +8039,73 @@
           "price": 150,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 800
+        }
+      ]
+    },
+    {
+      "name": "rabbit. YKS TYT",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/1c/fd/061cfd74-9c6c-4416-a0cd-22a261f94835/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#F8F8F8",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 200,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2027-01-01",
+          "yearly": 900
+        }
+      ]
+    },
+    {
+      "name": "Slim AI",
+      "category": "Diğer",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/e2/77/1de277c2-8da4-3cd3-e589-105e82875c7b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/",
+      "background": "#99EF61",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Premium",
+          "detail": "App Store",
+          "price": 500,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2027-01-01",
+          "yearly": 3000
+        }
+      ]
+    },
+    {
+      "name": "KAISER",
+      "category": "Eğlence",
+      "more": true,
+      "logo": null,
+      "color": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d5/94/7fd59408-07d2-32fa-dd0b-42472b3e5e31/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/",
+      "background": "#931A29",
+      "named": false,
+      "icon": null,
+      "plans": [
+        {
+          "name": "Pro",
+          "detail": "App Store",
+          "price": 170,
+          "currency": "TL",
+          "previousPrice": null,
+          "checked": "2027-01-01"
         }
       ]
     },
@@ -8061,7 +8126,7 @@
           "price": 36,
           "currency": "TL",
           "previousPrice": null,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "yearly": 145
         }
       ]
