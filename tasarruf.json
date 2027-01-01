@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21",
+ "updatedAt": "2026-12-28",
  "includes": [
   {
    "app": "YouTube",
@@ -219,22 +219,6 @@
      "text": {
       "tr": "Aylık kredin azalır, bazı modeller gider.",
       "en": "Fewer credits a month and fewer models."
-     }
-    }
-   ]
-  },
-  {
-   "app": "HBO Max",
-   "plans": [
-    {
-     "name": "Premium",
-     "text": null
-    },
-    {
-     "name": "Standart",
-     "text": {
-      "tr": "Görüntü kalitesi ve aynı anda izleyen cihaz sayısı düşer.",
-      "en": "Lower picture quality and fewer devices at a time."
      }
     }
    ]
@@ -524,7 +508,7 @@
    "app": "Deezer",
    "plans": [
     {
-     "single": "Premium",
+     "single": "Aile web",
      "group": "Aile",
      "people": 2
     }
@@ -532,16 +516,6 @@
   },
   {
    "app": "1Password",
-   "plans": [
-    {
-     "single": "Bireysel",
-     "group": "Aile",
-     "people": 2
-    }
-   ]
-  },
-  {
-   "app": "Simply Piano",
    "plans": [
     {
      "single": "Bireysel",
@@ -773,7 +747,7 @@
     "en": "Insight Timer"
    },
    "store": 337472899,
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/ff/bc/7affbc22-cde0-8cf0-c20a-611dfa71a89d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/97/bb/5597bb08-a122-d7dd-45b2-e6521fbb9932/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
    "background": "#FDFCFB",
    "text": {
     "tr": "Binlerce meditasyon ücretsiz. Çoğu İngilizce.",
@@ -789,7 +763,7 @@
     "en": "Lichess"
    },
    "store": 1662361230,
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/ce/01/8fce01c5-332f-450b-0f0b-a8c065245da8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/75/ed/3a75edd2-8a28-cf0c-bfc3-8733c3db3a4c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/",
    "background": "#121416",
    "text": {
     "tr": "Tamamen ücretsiz ve reklamsız satranç.",
@@ -994,7 +968,7 @@
     "en": "tabii"
    },
    "store": 1668441657,
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/f3/4e/48f34e2d-b759-f839-8275-8657f377cc0a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/1e/d1/711ed159-2c45-eab0-a187-e5d7f1b6237d/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/",
    "background": "#000000",
    "text": {
     "tr": "Yerini tutmaz, ama ücretsiz dizi ve filmleri var.",

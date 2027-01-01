@@ -1,46 +1,11 @@
 {
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "owned": [
-  {
-   "id": "vakifbank",
-   "name": {
-    "tr": "VakıfBank",
-    "en": "VakıfBank"
-   }
-  },
-  {
-   "id": "qnb",
-   "name": {
-    "tr": "QNB",
-    "en": "QNB"
-   }
-  },
-  {
-   "id": "teb",
-   "name": {
-    "tr": "TEB",
-    "en": "TEB"
-   }
-  },
-  {
-   "id": "fibabanka",
-   "name": {
-    "tr": "Fibabanka Hızlı Kart",
-    "en": "Fibabanka Hızlı Kart"
-   }
-  },
   {
    "id": "enpara",
    "name": {
     "tr": "Enpara",
     "en": "Enpara"
-   }
-  },
-  {
-   "id": "on",
-   "name": {
-    "tr": "ON",
-    "en": "ON"
    }
   },
   {
@@ -55,41 +20,6 @@
    "name": {
     "tr": "CEPTETEB",
     "en": "CEPTETEB"
-   }
-  },
-  {
-   "id": "getirfinans",
-   "name": {
-    "tr": "GetirFinans",
-    "en": "GetirFinans"
-   }
-  },
-  {
-   "id": "hayatfinans",
-   "name": {
-    "tr": "Hayat Finans",
-    "en": "Hayat Finans"
-   }
-  },
-  {
-   "id": "papara",
-   "name": {
-    "tr": "Papara",
-    "en": "Papara"
-   }
-  },
-  {
-   "id": "paycell",
-   "name": {
-    "tr": "Paycell",
-    "en": "Paycell"
-   }
-  },
-  {
-   "id": "tami",
-   "name": {
-    "tr": "Tami",
-    "en": "Tami"
    }
   },
   {
@@ -115,129 +45,6 @@
   }
  ],
  "cards": [
-  {
-   "id": "vakifbank-f5acaa",
-   "owner": "vakifbank",
-   "name": "VakıfBank",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "HBO Max",
-    "Exxen",
-    "GAİN",
-    "tabii",
-    "fizy",
-    "Amazon"
-   ],
-   "percent": 25,
-   "cap": 200,
-   "total": 200,
-   "each": 50,
-   "cash": false,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "qnb-7e6e3b",
-   "owner": "qnb",
-   "name": "QNB",
-   "apps": [
-    "ChatGPT",
-    "Gemini",
-    "Claude"
-   ],
-   "percent": 100,
-   "cap": 300,
-   "total": 300,
-   "each": 150,
-   "min": 750,
-   "cash": false,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.qnbcard.com.tr/kampanyalar/secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765",
-   "text": {
-    "tr": "Önce uygulamadan ya da SMS ile katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app or by SMS first. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "qnb-565b32",
-   "owner": "qnb",
-   "name": "QNB",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "MUBI",
-    "GAİN",
-    "Amazon"
-   ],
-   "percent": 20,
-   "cap": 200,
-   "total": 200,
-   "cash": false,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.qnbcard.com.tr/kampanyalar/qnb-kredi-kartinizla-dijital-platform-harcamalarina-20-indirim-firsati-43807",
-   "text": {
-    "tr": "Önce uygulamadan ya da SMS ile katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app or by SMS first. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "teb-3ec052",
-   "owner": "teb",
-   "name": "TEB",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "Disney+",
-    "MUBI",
-    "Deezer",
-    "LinkedIn"
-   ],
-   "percent": 25,
-   "cap": 300,
-   "total": 300,
-   "max": 750,
-   "cash": false,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.teb.com.tr/sizin-icin/dijital-platform-300/",
-   "text": {
-    "tr": "Önce uygulamadan ya da SMS ile katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app or by SMS first. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "fibabanka-d07a37",
-   "owner": "fibabanka",
-   "name": "Fibabanka Hızlı Kart",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube"
-   ],
-   "percent": 25,
-   "cap": 150,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.fibabanka.com.tr/kartlar/banka-karti",
-   "text": {
-    "tr": "O ay bankanın uygulamasına en az bir kez girmelisin. Başka şartı olabilir, sayfasına bak.",
-    "en": "Open the bank's app at least once that month. It may have other terms, check its page."
-   }
-  },
   {
    "id": "enpara-338167",
    "owner": "enpara",
@@ -278,67 +85,6 @@
    }
   },
   {
-   "id": "on-c492e7",
-   "owner": "on",
-   "name": "ON",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "MUBI",
-    "GAİN",
-    "tabii",
-    "TOD",
-    "TV+",
-    "Amazon",
-    "S Sport Plus"
-   ],
-   "percent": 50,
-   "cap": 250,
-   "total": 2000,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://on.com.tr/dijital-uyeliklerde-50-iade-onda",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "hadi-df3703",
-   "owner": "hadi",
-   "name": "Hadi Black",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "MUBI",
-    "GAİN",
-    "tabii",
-    "TOD",
-    "ChatGPT",
-    "Gemini"
-   ],
-   "percent": 50,
-   "cap": 500,
-   "each": 50,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Son ekstren en az 10.000 TL olmalı. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. Your last statement must be at least 10,000 TL. It may have other terms, check its page."
-   }
-  },
-  {
    "id": "cepteteb-cf53d2",
    "owner": "cepteteb",
    "name": "CEPTETEB",
@@ -371,123 +117,6 @@
    }
   },
   {
-   "id": "getirfinans-3ab98d",
-   "owner": "getirfinans",
-   "name": "GetirFinans",
-   "apps": [
-    "ChatGPT",
-    "Claude"
-   ],
-   "percent": 20,
-   "cap": 250,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade",
-   "text": {
-    "tr": "Başka şartı olabilir, sayfasına bak.",
-    "en": "It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "hayatfinans-0c5505",
-   "owner": "hayatfinans",
-   "name": "Hayat Finans",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "HBO Max",
-    "tabii",
-    "TOD",
-    "ChatGPT"
-   ],
-   "percent": 75,
-   "cap": 300,
-   "total": 300,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi",
-   "text": {
-    "tr": "Bir yakınına da Biz Kart tanımlamış olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "You must also have given a relative a Biz Kart. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "papara-f0e1a9",
-   "owner": "papara",
-   "name": "Papara",
-   "apps": [
-    "Netflix",
-    "Spotify",
-    "YouTube",
-    "Disney+",
-    "HBO Max",
-    "Exxen",
-    "tabii",
-    "TOD",
-    "Amazon"
-   ],
-   "percent": 50,
-   "cap": 150,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.papara.com/cashback/platform-cashback",
-   "text": {
-    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "papara-0f23b9",
-   "owner": "papara",
-   "name": "Papara",
-   "apps": [
-    "ChatGPT",
-    "Claude"
-   ],
-   "percent": 25,
-   "cap": 250,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.papara.com/cashback/yapay-zeka-cashback",
-   "text": {
-    "tr": "Bu ay ve geçen ay toplam 750 TL harcamış olmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "You need 750 TL of spending in this and the last month. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "paycell-9bec9e",
-   "owner": "paycell",
-   "name": "Paycell",
-   "apps": [
-    "HBO Max",
-    "Exxen",
-    "MUBI",
-    "GAİN",
-    "TOD",
-    "TV+",
-    "fizy",
-    "S Sport Plus",
-    "Deezer",
-    "Storytel"
-   ],
-   "percent": 50,
-   "cap": 50,
-   "total": 50,
-   "cash": false,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-dijital-platformlarda-hediye",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. It may have other terms, check its page."
-   }
-  },
-  {
    "id": "tkpay-d22bb5",
    "owner": "tkpay",
    "name": "TKPAY",
@@ -511,81 +140,33 @@
    }
   },
   {
-   "id": "on-649142",
-   "owner": "on",
-   "name": "ON",
-   "apps": [
-    "ChatGPT"
-   ],
-   "percent": 50,
-   "cap": 250,
-   "total": 250,
-   "cash": true,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "paycell-5366da",
-   "owner": "paycell",
-   "name": "Paycell",
-   "apps": [
-    "Netflix"
-   ],
-   "percent": 50,
-   "cap": 129.99,
-   "total": 129.99,
-   "cash": false,
-   "store": false,
-   "until": "2026-12-31",
-   "page": "https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden",
-   "text": {
-    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
-    "en": "Join in the app first. It may have other terms, check its page."
-   }
-  },
-  {
-   "id": "tami-cok",
-   "owner": "tami",
-   "name": "Tami",
+   "id": "hadi-df3703",
+   "owner": "hadi",
+   "name": "Hadi Black",
    "apps": [
     "Netflix",
     "Spotify",
     "YouTube",
-    "ChatGPT"
+    "Disney+",
+    "HBO Max",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "tabii",
+    "TOD",
+    "ChatGPT",
+    "Gemini"
    ],
-   "percent": 10,
-   "cap": 150,
-   "total": 150,
-   "per": {
-    "Netflix": {
-     "percent": 10,
-     "cap": 40
-    },
-    "Spotify": {
-     "percent": 10,
-     "cap": 30
-    },
-    "YouTube": {
-     "percent": 10,
-     "cap": 30
-    },
-    "ChatGPT": {
-     "percent": 10,
-     "cap": 50
-    }
-   },
+   "percent": 50,
+   "cap": 500,
+   "each": 50,
    "cash": true,
    "store": false,
-   "until": "2026-12-31",
-   "page": "https://www.tami.com.tr/kampanyalar/tami-kart",
+   "until": "2027-01-31",
+   "page": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
    "text": {
-    "tr": "Başka şartı olabilir, sayfasına bak.",
-    "en": "It may have other terms, check its page."
+    "tr": "Önce uygulamada kampanyaya katılmalısın. Başka şartı olabilir, sayfasına bak.",
+    "en": "Join in the app first. It may have other terms, check its page."
    }
   },
   {
